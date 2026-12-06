@@ -25,8 +25,14 @@ export function analytics(complaints) {
  */
 export async function getAnalyticsWithML(complaints = [], options = {}) {
   const baseStats = analytics(complaints);
-  const mlServiceUrl = options.mlServiceUrl || process.env.ML_SERVICE_URL || "http://127.0.0.1:8000";
-  const timeoutMs = options.timeoutMs || 3500;
+  const mlServiceUrl = (options.mlServiceUrl || process.env.ML_SERVICE_URL || "http://127.0.0.1:8000")
+    .replace(/\/+$/, "");
+  // A hosted ML service can take tens of seconds to wake after idling. Keep
+  // the API available by falling back only after a realistic cold-start wait.
+  const configuredTimeout = Number.parseInt(process.env.ML_SERVICE_TIMEOUT_MS || "60000", 10);
+  const timeoutMs = options.timeoutMs || (Number.isFinite(configuredTimeout) && configuredTimeout > 0
+    ? configuredTimeout
+    : 60000);
 
   // Sanitize complaints payload: only send non-PII fields to ML service
   const mlPayload = {

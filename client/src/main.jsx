@@ -2906,12 +2906,51 @@ function TabOverview({ complaints, onViewAnalytics }) {
   );
 }
 
+function PredictionSummary({ title, model, valueKey }) {
+  if (model?.status !== "operational") {
+    return <p style={{ margin: "1rem 0 0", paddingTop: "0.75rem", borderTop: "1px solid var(--gov-border)", fontSize: "0.78rem", color: "var(--gov-text-muted)" }}><strong>Decision Tree prediction unavailable:</strong> {model?.message || "A verified historical training model is required."}</p>;
+  }
+  const items = model.predicted_distribution || [];
+  return <div style={{ marginTop: "1rem", paddingTop: "0.75rem", borderTop: "1px solid var(--gov-border)" }}>
+    <div style={{ fontSize: "0.78rem", fontWeight: 800, color: "var(--gov-text-main)", marginBottom: "0.4rem" }}>DECISION TREE · {title.toUpperCase()} {model.dataset_info?.demo_only && <span style={{ marginLeft: "0.5rem", background: "#fef3c7", color: "#92400e", padding: "2px 5px", borderRadius: "4px" }}>DEMO ONLY · SYNTHETIC DATA</span>}</div>
+    <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>{items.map(item => <span key={item[valueKey]} style={{ background: "#fff7ed", color: "#9a3412", padding: "4px 7px", borderRadius: "5px", fontSize: "0.75rem", fontWeight: 700 }}>{item[valueKey].replaceAll("_", " ")}: {item.count} ({item.percentage}%)</span>)}</div>
+  </div>;
+}
+
 function TabAnalytics({ complaints, officer }) {
   const [timeFilter, setTimeFilter] = useState("30d");
   const [resBreakdown, setResBreakdown] = useState("category"); // 'category' or 'district'
   const [hoveredPoint, setHoveredPoint] = useState(null);
   const [hoveredDonut, setHoveredDonut] = useState(null);
   const [hoveredResPoint, setHoveredResPoint] = useState(null);
+  const [mlData, setMlData] = useState(null);
+  const [mlLoading, setMlLoading] = useState(false);
+  const [mlError, setMlError] = useState(null);
+  const [mlRefreshNonce, setMlRefreshNonce] = useState(0);
+  const decisionModels = mlData?.models || {};
+  const isSeverityModelOperational = mlData?.severity_status === "operational";
+
+  useEffect(() => {
+    let isMounted = true;
+    async function fetchAnalytics() {
+      setMlLoading(true);
+      try {
+        const data = await api("/api/complaints/analytics");
+        if (isMounted) {
+          setMlData(data?.mlAnalytics || null);
+          setMlError(null);
+        }
+      } catch (err) {
+        if (isMounted) {
+          setMlError(err.message || "Failed to load ML analytics");
+        }
+      } finally {
+        if (isMounted) setMlLoading(false);
+      }
+    }
+    fetchAnalytics();
+    return () => { isMounted = false; };
+  }, [complaints, mlRefreshNonce]);
 
   // Time filter logic for Complaints Over Time
   const filteredComplaints = useMemo(() => {
@@ -2974,6 +3013,25 @@ function TabAnalytics({ complaints, officer }) {
     return dates;
   }, [filteredComplaints, timeFilter]);
 
+  // ARIMA forecasts are returned only by the protected Analytics endpoint.
+  // Keep them visually separate from observed complaints and show them only
+  // on daily views, where a 7-day prediction horizon is meaningful.
+  const arimaForecast = useMemo(() => {
+    const forecast = mlData?.volume_forecast;
+    if ((timeFilter !== "7d" && timeFilter !== "30d") || forecast?.status !== "operational") return [];
+    const lastObservedKey = timeChartData[timeChartData.length - 1]?.key;
+    return (forecast.forecast || [])
+      .filter((point) => point?.date && point.date > lastObservedKey)
+      .map((point) => ({
+        key: point.date,
+        label: new Date(`${point.date}T00:00:00`).toLocaleDateString("en-US", { month: "short", day: "numeric" }),
+        count: Number(point.predicted_count),
+        lowerBound: Number(point.lower_bound),
+        upperBound: Number(point.upper_bound),
+        isForecast: true
+      }));
+  }, [mlData, timeChartData, timeFilter]);
+
   // SVG Coordinates for Chart 1
   const svgWidth = 620;
   const svgHeight = 220;
@@ -2981,15 +3039,38 @@ function TabAnalytics({ complaints, officer }) {
   const graphWidth = svgWidth - padding.left - padding.right;
   const graphHeight = svgHeight - padding.top - padding.bottom;
 
-  const maxVal = Math.max(...timeChartData.map(d => d.count), 5);
-  const points = timeChartData.map((d, index) => {
-    const x = padding.left + (index / Math.max(timeChartData.length - 1, 1)) * graphWidth;
+  const chartSeries = [...timeChartData, ...arimaForecast];
+  const maxVal = Math.max(...chartSeries.map(d => Math.max(d.count, d.upperBound || 0)), 5);
+  const points = chartSeries.map((d, index) => {
+    const x = padding.left + (index / Math.max(chartSeries.length - 1, 1)) * graphWidth;
     const y = padding.top + graphHeight - (d.count / maxVal) * graphHeight;
     return { ...d, x, y };
   });
 
-  const linePath = points.map((p, i) => (i === 0 ? "M " : "L ") + p.x + " " + p.y).join(" ");
-  const areaPath = points.length ? linePath + " L " + points[points.length - 1].x + " " + (padding.top + graphHeight) + " L " + points[0].x + " " + (padding.top + graphHeight) + " Z" : "";
+  const observedPoints = points.filter((point) => !point.isForecast);
+  const forecastPoints = points.filter((point) => point.isForecast);
+  const smoothPath = (series) => {
+    if (!series.length) return "";
+    if (series.length === 1) return `M ${series[0].x} ${series[0].y}`;
+    let path = `M ${series[0].x} ${series[0].y}`;
+    for (let index = 0; index < series.length - 1; index++) {
+      const previous = series[index - 1] || series[index];
+      const current = series[index];
+      const next = series[index + 1];
+      const afterNext = series[index + 2] || next;
+      const controlOneX = current.x + (next.x - previous.x) / 6;
+      const controlOneY = current.y + (next.y - previous.y) / 6;
+      const controlTwoX = next.x - (afterNext.x - current.x) / 6;
+      const controlTwoY = next.y - (afterNext.y - current.y) / 6;
+      path += ` C ${controlOneX} ${controlOneY}, ${controlTwoX} ${controlTwoY}, ${next.x} ${next.y}`;
+    }
+    return path;
+  };
+  const linePath = smoothPath(observedPoints);
+  const forecastPath = forecastPoints.length && observedPoints.length
+    ? smoothPath([observedPoints[observedPoints.length - 1], ...forecastPoints])
+    : "";
+  const areaPath = observedPoints.length ? linePath + " L " + observedPoints[observedPoints.length - 1].x + " " + (padding.top + graphHeight) + " L " + observedPoints[0].x + " " + (padding.top + graphHeight) + " Z" : "";
 
   // Chart 2: Status Distribution (Donut Chart)
   const statusStats = useMemo(() => {
@@ -3258,16 +3339,16 @@ function TabAnalytics({ complaints, officer }) {
   }, [complaints]);
 
   return (
-    <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+    <div className="analytics-dashboard" style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
       {/* 1. Complaint Overview — Essential: Complaints Over Time (Line Chart) */}
-      <div className="gov-card" style={{ position: "relative" }}>
+      <div className="gov-card analytics-chart-card analytics-trend-card" style={{ position: "relative" }}>
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1rem", marginBottom: "1.25rem" }}>
           <div>
             <div className="gov-card-title" style={{ marginBottom: "0.25rem" }}>
               <span>📈 Complaints Over Time</span>
             </div>
             <p style={{ margin: 0, fontSize: "0.875rem", color: "var(--gov-text-muted)" }}>
-              Identify spike trends and surge frequency across selected timelines
+              Observed complaint volume{arimaForecast.length ? " with a 7-day ARIMA forecast" : " across selected timelines"}
             </p>
           </div>
           <div className="gov-filter-bar" style={{ margin: 0 }}>
@@ -3289,14 +3370,21 @@ function TabAnalytics({ complaints, officer }) {
           </div>
         </div>
 
+        <div className="analytics-chart-legend" aria-label="Chart legend">
+          <span><i className="analytics-legend-line observed" />Observed complaints</span>
+          {arimaForecast.length > 0 && <span><i className="analytics-legend-line forecast" />ARIMA forecast · next 7 days</span>}
+          {mlData?.volume_forecast?.status === "unavailable" && <span className="analytics-forecast-note">Forecast unavailable: {mlData.volume_forecast.message}</span>}
+        </div>
+
         {/* Line Chart Area */}
         <div style={{ width: "100%", overflowX: "auto" }}>
           <div style={{ minWidth: "550px", position: "relative" }}>
             <svg viewBox={"0 0 " + svgWidth + " " + svgHeight} style={{ width: "100%", height: "auto", display: "block" }}>
               <defs>
                 <linearGradient id="lineAreaGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor="#f97316" stopOpacity="0.25" />
-                  <stop offset="100%" stopColor="#f97316" stopOpacity="0.0" />
+                  <stop offset="0%" stopColor="#2645c7" stopOpacity="0.24" />
+                  <stop offset="70%" stopColor="#7c91df" stopOpacity="0.08" />
+                  <stop offset="100%" stopColor="#dbeafe" stopOpacity="0" />
                 </linearGradient>
               </defs>
 
@@ -3311,8 +3399,8 @@ function TabAnalytics({ complaints, officer }) {
                       y1={y}
                       x2={svgWidth - padding.right}
                       y2={y}
-                      stroke="#e2e8f0"
-                      strokeDasharray="3,3"
+                      stroke="#dbe7f5"
+                      strokeDasharray="2,5"
                     />
                     <text
                       x={padding.left - 8}
@@ -3333,8 +3421,20 @@ function TabAnalytics({ complaints, officer }) {
                 <path
                   d={linePath}
                   fill="none"
-                  stroke="#f97316"
+                  stroke="#2645c7"
                   strokeWidth="3"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              )}
+
+              {forecastPath && (
+                <path
+                  d={forecastPath}
+                  fill="none"
+                  stroke="#9ca3af"
+                  strokeWidth="2.5"
+                  strokeDasharray="6 7"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
@@ -3343,16 +3443,20 @@ function TabAnalytics({ complaints, officer }) {
               {/* Points */}
               {points.map((p, i) => {
                 const showLabel = points.length <= 10 || i % Math.ceil(points.length / 7) === 0 || i === points.length - 1;
+                const isObservedEndpoint = !p.isForecast && p === observedPoints[observedPoints.length - 1];
+                const isForecastEndpoint = p.isForecast && p === forecastPoints[forecastPoints.length - 1];
+                const isVisibleMarker = isObservedEndpoint || isForecastEndpoint || hoveredPoint === p;
                 return (
                   <g key={i}>
                     <circle
                       cx={p.x}
                       cy={p.y}
-                      r={hoveredPoint === p ? 6 : 4}
-                      fill={hoveredPoint === p ? "#f97316" : "white"}
-                      stroke="#f97316"
-                      strokeWidth="2.5"
-                      style={{ cursor: "pointer", transition: "r 0.15s" }}
+                      r={hoveredPoint === p ? 6 : 4.8}
+                      fill={p.isForecast ? "#a3a3a3" : "#2645c7"}
+                      stroke={p.isForecast ? "#ffffff" : "#1d37a4"}
+                      strokeWidth="1.5"
+                      opacity={isVisibleMarker ? 1 : 0}
+                      style={{ cursor: "pointer", transition: "opacity 0.15s, r 0.15s" }}
                       onMouseEnter={() => setHoveredPoint(p)}
                       onMouseLeave={() => setHoveredPoint(null)}
                     />
@@ -3390,17 +3494,227 @@ function TabAnalytics({ complaints, officer }) {
                 }}
               >
                 <div style={{ fontWeight: 700 }}>{hoveredPoint.label}</div>
-                <div style={{ color: "var(--gov-orange)" }}>{hoveredPoint.count} complaint{hoveredPoint.count === 1 ? "" : "s"}</div>
+                <div style={{ color: hoveredPoint.isForecast ? "#d1d5db" : "#bfdbfe" }}>
+                  {hoveredPoint.isForecast ? "Forecast: " : "Observed: "}{hoveredPoint.count} complaint{hoveredPoint.count === 1 ? "" : "s"}
+                </div>
+                {hoveredPoint.isForecast && <div style={{ fontSize: "0.7rem", color: "#e5e7eb" }}>95% range: {hoveredPoint.lowerBound}–{hoveredPoint.upperBound}</div>}
               </div>
             )}
           </div>
         </div>
       </div>
 
+      {/* 2. Machine Learning Severity Predictions (Random Forest Classifier) */}
+      <div className="gov-card ml-analytics-card">
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "1rem", marginBottom: "0.75rem" }}>
+          <div>
+            <div className="gov-card-title ml-analytics-title" style={{ marginBottom: "0.25rem", display: "flex", alignItems: "center", gap: "0.5rem" }}>
+              <span>🤖 Machine Learning Severity Forecast</span>
+              <span style={{ fontSize: "0.75rem", background: "#f3e8ff", color: "#7e22ce", padding: "2px 8px", borderRadius: "999px", fontWeight: 700 }}>
+                Random Forest Classifier
+              </span>
+              <span style={{ fontSize: "0.7rem", background: "#fef3c7", color: "#92400e", padding: "2px 7px", borderRadius: "999px", fontWeight: 700 }}>
+                Demo data only
+              </span>
+            </div>
+            <p style={{ margin: 0, fontSize: "0.875rem", color: "var(--gov-text-muted)" }}>
+              Automated multi-class risk classification based on symptom text and violation categories
+            </p>
+          </div>
+          <div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
+            {isSeverityModelOperational ? (
+              <span className="ml-service-status is-operational">
+                <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#16a34a", display: "inline-block" }}></span>
+                Model Operational
+              </span>
+            ) : (
+              <span className="ml-service-status is-unavailable">
+                <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#f59e0b", display: "inline-block" }}></span>
+                {mlLoading ? "Evaluating..." : "Service Offline"}
+              </span>
+            )}
+          </div>
+        </div>
+
+        {isSeverityModelOperational ? (
+          <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
+            {/* Predicted Severity Distribution */}
+            <div>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: "0.75rem" }}>
+                <span style={{ fontWeight: 700, fontSize: "0.875rem", color: "var(--gov-text-main)" }}>
+                  Predicted Severity Distribution ({mlData.total_evaluated || complaints.length} Active Complaints)
+                </span>
+                <span style={{ fontSize: "0.75rem", color: "var(--gov-text-muted)" }}>
+                  Target Classes: Low, Medium, High
+                </span>
+              </div>
+
+              {/* 3 KPI Distribution Cards */}
+              <div className="ml-severity-grid">
+                {(mlData.distribution || []).map((dist) => {
+                  const borderCol = dist.severity === "High" ? "#ef4444" : dist.severity === "Medium" ? "#f59e0b" : "#10b981";
+                  const bgLight = dist.severity === "High" ? "#fef2f2" : dist.severity === "Medium" ? "#fffbeb" : "#f0fdf4";
+                  const badgeCol = dist.severity === "High" ? "#991b1b" : dist.severity === "Medium" ? "#92400e" : "#166534";
+                  return (
+                    <div
+                      key={dist.severity}
+                      className="ml-severity-card"
+                      style={{ "--severity-color": borderCol, "--severity-surface": bgLight, "--severity-text": badgeCol }}
+                    >
+                      <div className="ml-severity-card-header">
+                        <span className="ml-severity-label">
+                          {dist.label}
+                        </span>
+                        <span className="ml-severity-percent">
+                          {dist.percentage}%
+                        </span>
+                      </div>
+                      <div className="ml-severity-value-row">
+                        <span className="ml-severity-value">
+                          {dist.count}
+                        </span>
+                        <span className="ml-severity-unit">
+                          complaints
+                        </span>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {/* Visual Stacked Proportional Distribution Bar */}
+              <div className="ml-distribution-bar" aria-label="Predicted severity distribution">
+                {(mlData.distribution || []).map((dist) => (
+                  <div
+                    key={dist.severity}
+                    style={{
+                      width: `${dist.percentage}%`,
+                      height: "100%",
+                      background: dist.color,
+                      transition: "width 0.4s ease"
+                    }}
+                    title={`${dist.label}: ${dist.count} (${dist.percentage}%)`}
+                  />
+                ))}
+              </div>
+            </div>
+
+            {/* Subgrid: Category-Wise Predicted Severity & Held-Out Test Evaluation Metrics */}
+            <div className="gov-grid gov-grid-2" style={{ marginTop: "0.5rem" }}>
+              {/* Category-Wise Breakdown */}
+              <div style={{ background: "#ffffff", border: "1px solid var(--gov-border)", borderRadius: "8px", padding: "1rem" }}>
+                <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "0.75rem" }}>
+                  <span style={{ fontWeight: 700, fontSize: "0.875rem", color: "var(--gov-text-main)" }}>
+                    📂 Category-Wise Predicted Severity
+                  </span>
+                  <span style={{ fontSize: "0.75rem", color: "var(--gov-text-muted)" }}>
+                    Cross-Tabulation
+                  </span>
+                </div>
+                <div style={{ overflowX: "auto" }}>
+                  <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.8125rem", textAlign: "left" }}>
+                    <thead>
+                      <tr style={{ borderBottom: "1px solid var(--gov-border)", color: "var(--gov-text-muted)", fontSize: "0.75rem" }}>
+                        <th style={{ padding: "6px 8px" }}>Category</th>
+                        <th style={{ padding: "6px 8px", textAlign: "center", color: "#166534" }}>Low</th>
+                        <th style={{ padding: "6px 8px", textAlign: "center", color: "#92400e" }}>Med</th>
+                        <th style={{ padding: "6px 8px", textAlign: "center", color: "#991b1b" }}>High</th>
+                        <th style={{ padding: "6px 8px", textAlign: "right" }}>Total</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {(mlData.category_breakdown || []).map((cat) => {
+                        const labelMap = {
+                          adulteration: "Adulteration",
+                          unhygienic_premises: "Poor Hygiene",
+                          expired_product: "Expired Product",
+                          pest_contamination: "Pest Infestation",
+                          mislabeling: "Mislabeling",
+                          other: "Other"
+                        };
+                        return (
+                          <tr key={cat.category} style={{ borderBottom: "1px solid #f8fafc" }}>
+                            <td style={{ padding: "6px 8px", fontWeight: 600 }}>{labelMap[cat.category] || cat.category}</td>
+                            <td style={{ padding: "6px 8px", textAlign: "center", color: "#10b981", fontWeight: 700 }}>{cat.low}</td>
+                            <td style={{ padding: "6px 8px", textAlign: "center", color: "#f59e0b", fontWeight: 700 }}>{cat.medium}</td>
+                            <td style={{ padding: "6px 8px", textAlign: "center", color: "#ef4444", fontWeight: 700 }}>{cat.high}</td>
+                            <td style={{ padding: "6px 8px", textAlign: "right", fontWeight: 700 }}>{cat.total}</td>
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+
+              {/* Held-Out Test Evaluation Metrics */}
+              <div style={{ background: "#ffffff", border: "1px solid var(--gov-border)", borderRadius: "8px", padding: "1rem", display: "flex", flexDirection: "column", justifyContent: "space-between" }}>
+                <div>
+                  <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "0.75rem" }}>
+                    <span style={{ fontWeight: 700, fontSize: "0.875rem", color: "var(--gov-text-main)" }}>
+                      🎯 Model Evaluation (Held-Out Test Set)
+                    </span>
+                    <span style={{ fontSize: "0.75rem", background: "#f1f5f9", padding: "2px 6px", borderRadius: "4px", color: "var(--gov-text-muted)" }}>
+                      20% Stratified Test
+                    </span>
+                  </div>
+
+                  <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.75rem", marginBottom: "0.75rem" }}>
+                    <div style={{ padding: "0.625rem", background: "#f8fafc", borderRadius: "6px", border: "1px solid #e2e8f0" }}>
+                      <div style={{ fontSize: "0.75rem", color: "var(--gov-text-muted)" }}>Macro F1-Score</div>
+                      <div style={{ fontSize: "1.25rem", fontWeight: 800, color: "#7e22ce" }}>
+                        {typeof mlData.evaluation_metrics?.macro_f1 === "number" ? (mlData.evaluation_metrics.macro_f1 * 100).toFixed(1) + "%" : "Not available"}
+                      </div>
+                    </div>
+                    <div style={{ padding: "0.625rem", background: "#f8fafc", borderRadius: "6px", border: "1px solid #e2e8f0" }}>
+                      <div style={{ fontSize: "0.75rem", color: "var(--gov-text-muted)" }}>Macro Precision</div>
+                      <div style={{ fontSize: "1.25rem", fontWeight: 800, color: "#2563eb" }}>
+                        {typeof mlData.evaluation_metrics?.macro_precision === "number" ? (mlData.evaluation_metrics.macro_precision * 100).toFixed(1) + "%" : "Not available"}
+                      </div>
+                    </div>
+                    <div style={{ padding: "0.625rem", background: "#f8fafc", borderRadius: "6px", border: "1px solid #e2e8f0" }}>
+                      <div style={{ fontSize: "0.75rem", color: "var(--gov-text-muted)" }}>Macro Recall</div>
+                      <div style={{ fontSize: "1.25rem", fontWeight: 800, color: "#059669" }}>
+                        {typeof mlData.evaluation_metrics?.macro_recall === "number" ? (mlData.evaluation_metrics.macro_recall * 100).toFixed(1) + "%" : "Not available"}
+                      </div>
+                    </div>
+                    <div style={{ padding: "0.625rem", background: "#f8fafc", borderRadius: "6px", border: "1px solid #e2e8f0" }}>
+                      <div style={{ fontSize: "0.75rem", color: "var(--gov-text-muted)" }}>Test Accuracy</div>
+                      <div style={{ fontSize: "1.25rem", fontWeight: 800, color: "var(--gov-orange)" }}>
+                        {typeof mlData.evaluation_metrics?.accuracy === "number" ? (mlData.evaluation_metrics.accuracy * 100).toFixed(1) + "%" : "Not available"}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div style={{ fontSize: "0.725rem", color: "var(--gov-text-muted)", borderTop: "1px solid #f1f5f9", paddingTop: "0.5rem" }}>
+                  <strong>Dataset limitation note: </strong>
+                  {mlData.dataset_info?.limitation_note || "Trained on synthetic complaint data calibrated to food safety risk guidelines. Advisory operational triaging tool; does not claim clinical or epidemiological accuracy."}
+                </div>
+              </div>
+            </div>
+          </div>
+        ) : (
+          <div className="ml-unavailable-state">
+            <div style={{ fontSize: "1.5rem", marginBottom: "0.5rem" }}>⚙️</div>
+            <strong style={{ color: "#92400e", fontSize: "0.9375rem" }}>Machine Learning Severity Engine is Offline</strong>
+            <p style={{ margin: "0.5rem 0 0.75rem 0", fontSize: "0.8125rem", color: "#78350f" }}>
+              {mlError || mlData?.message || "The Python FastAPI service (port 8000) is not responding."} All existing operational analytics above and below remain completely functional.
+            </p>
+            <div className="ml-unavailable-actions">
+              <button type="button" className="ml-retry-button" onClick={() => setMlRefreshNonce((value) => value + 1)} disabled={mlLoading}>
+                {mlLoading ? "Checking service…" : "Retry ML analytics"}
+              </button>
+              <code>python ml-service/main.py</code>
+            </div>
+          </div>
+        )}
+      </div>
+
       {/* Row 2: Status Distribution & Complaint Type Distribution */}
-      <div className="gov-grid gov-grid-2">
+      <div className="gov-grid gov-grid-2 analytics-secondary-charts">
         {/* 2. Complaint Status Distribution — Donut */}
-        <div className="gov-card">
+        <div className="gov-card analytics-chart-card analytics-donut-card">
           <div className="gov-card-title" style={{ justifyContent: "space-between" }}>
             <span>🍩 Complaint Status Distribution</span>
             <span style={{ fontSize: "0.75rem", color: "var(--gov-text-muted)", fontWeight: 600 }}>
@@ -3491,10 +3805,11 @@ function TabAnalytics({ complaints, officer }) {
               ))}
             </div>
           </div>
+          <PredictionSummary title="Predicted outcome for open complaints" model={decisionModels.status} valueKey="status" />
         </div>
 
         {/* 3. Complaint Type Distribution — Horizontal Bar Chart */}
-        <div className="gov-card">
+        <div className="gov-card analytics-chart-card analytics-category-card">
           <div className="gov-card-title" style={{ justifyContent: "space-between" }}>
             <span>📊 Complaint Type Distribution</span>
             <span style={{ fontSize: "0.75rem", color: "var(--gov-text-muted)", fontWeight: 600 }}>
@@ -3529,11 +3844,12 @@ function TabAnalytics({ complaints, officer }) {
               </div>
             ))}
           </div>
+          <PredictionSummary title="Predicted complaint categories" model={decisionModels.type} valueKey="category" />
         </div>
       </div>
 
       {/* Row 3: Complaints by District / Area (Choropleth Density & Ranking) */}
-      <div className="gov-card">
+      <div className="gov-card analytics-chart-card analytics-density-card">
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "1rem", marginBottom: "1rem" }}>
           <div>
             <div className="gov-card-title" style={{ marginBottom: "0.25rem" }}>
@@ -3612,6 +3928,14 @@ function TabAnalytics({ complaints, officer }) {
           </div>
         </div>
       </div>
+
+      {decisionModels.risk?.status === "operational" ? (
+        <div style={{ marginTop: "-0.75rem", padding: "0.75rem", border: "1px solid var(--gov-border)", borderRadius: "8px", fontSize: "0.78rem" }}>
+          <strong>DECISION TREE · PREDICTED AREA RISK:</strong>{" "}
+          {(decisionModels.risk.predicted_area_risk || []).map(item => <span key={item.district} style={{ marginLeft: "0.5rem", color: item.risk === "High" ? "#b91c1c" : item.risk === "Medium" ? "#b45309" : "#15803d", fontWeight: 700 }}>{item.district}: {item.risk}</span>)}
+          <div style={{ marginTop: "0.35rem", color: "var(--gov-text-muted)" }}>{decisionModels.risk.method}</div>
+        </div>
+      ) : <p style={{ margin: "-0.75rem 0 0", padding: "0.75rem", border: "1px solid var(--gov-border)", borderRadius: "8px", fontSize: "0.78rem", color: "var(--gov-text-muted)" }}><strong>Decision Tree area-risk prediction unavailable:</strong> {decisionModels.risk?.message || "A verified dated historical training export is required."}</p>}
 
       {/* Row 4: Resolution & Officer Performance Section Header */}
       <div style={{ marginTop: "0.5rem" }}>

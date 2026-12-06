@@ -18,3 +18,68 @@ export function analytics(complaints) {
     resolutionTrend: [5, 4.7, 4.2, 4.4, 3.9, 4.1]
   };
 }
+/**
+ * Fetches analytics combined with ML severity predictions.
+ * If the Python ML service is unreachable, gracefully returns standard analytics
+ * with mlAnalytics marked as 'unavailable', preserving full platform uptime.
+ */
+export async function getAnalyticsWithML(complaints = [], options = {}) {
+  const baseStats = analytics(complaints);
+  const mlServiceUrl = options.mlServiceUrl || process.env.ML_SERVICE_URL || "http://127.0.0.1:8000";
+  const timeoutMs = options.timeoutMs || 3500;
+
+  // Sanitize complaints payload: only send non-PII fields to ML service
+  const mlPayload = {
+    complaints: complaints.map((c) => ({
+      id: String(c._id || c.id || ""),
+      category: c.category || "other",
+      description: c.description || "",
+      district: c.district || "",
+      status: c.status || "",
+      createdAt: c.createdAt || null
+    }))
+  };
+
+  let mlAnalytics = {
+    ml_status: "unavailable",
+    model_family: "DecisionTreeClassifier",
+    message: "Decision Tree analytics service is currently unavailable.",
+    models: {}
+  };
+
+  try {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      const response = await fetch(`${mlServiceUrl}/analytics`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(mlPayload),
+        signal: controller.signal
+      });
+
+      if (response.ok) {
+        const data = await response.json();
+        // Treat a malformed upstream result as unavailable: never present an
+        // unverified response as an operational model result.
+        if (!data?.models || typeof data.models !== "object") {
+          mlAnalytics.message = "ML Service returned an incomplete analytics result.";
+        } else {
+          mlAnalytics = { ...data };
+        }
+      } else {
+        mlAnalytics.message = `ML Service responded with HTTP ${response.status}`;
+      }
+    } finally {
+      clearTimeout(timeoutId);
+    }
+  } catch (err) {
+    mlAnalytics.message = `ML Service unreachable (${err.name === "AbortError" ? "timed out" : err.message || "connection error"}).`;
+  }
+
+  return {
+    ...baseStats,
+    mlAnalytics
+  };
+}
+

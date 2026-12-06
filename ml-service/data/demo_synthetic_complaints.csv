@@ -1,0 +1,558 @@
+description,category,district,status,createdAt
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nagpur,resolved,2026-01-01T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Pune,submitted,2026-01-02T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Pune,closed,2026-01-02T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Pune,fake,2026-01-03T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Pune,submitted,2026-01-04T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Pune,fake,2026-01-05T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Nagpur,resolved,2026-01-05T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Mumbai,resolved,2026-01-05T02:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 3,unhygienic_premises,Pune,closed,2026-01-05T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 4,unhygienic_premises,Thane,submitted,2026-01-05T04:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Mumbai,resolved,2026-01-06T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nashik,under_review,2026-01-07T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Thane,closed,2026-01-07T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Nagpur,resolved,2026-01-07T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Nagpur,action_taken,2026-01-07T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,closed,2026-01-08T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Pune,closed,2026-01-08T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Kolhapur,submitted,2026-01-09T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Nashik,fake,2026-01-09T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Pune,closed,2026-01-09T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Nagpur,under_review,2026-01-10T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Pune,resolved,2026-01-10T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Mumbai,resolved,2026-01-10T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Thane,resolved,2026-01-10T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 4,other,Mumbai,under_review,2026-01-10T04:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Mumbai,resolved,2026-01-11T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Nashik,submitted,2026-01-11T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Thane,closed,2026-01-11T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Kolhapur,resolved,2026-01-11T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nagpur,under_review,2026-01-12T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Nashik,under_review,2026-01-12T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Nashik,closed,2026-01-12T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Kolhapur,fake,2026-01-12T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nagpur,resolved,2026-01-13T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Nagpur,submitted,2026-01-13T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Pune,closed,2026-01-13T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Pune,submitted,2026-01-13T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 4,other,Mumbai,fake,2026-01-13T04:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Kolhapur,under_review,2026-01-14T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Thane,fake,2026-01-14T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Mumbai,resolved,2026-01-15T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Kolhapur,fake,2026-01-15T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Pune,closed,2026-01-16T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Pune,resolved,2026-01-16T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Kolhapur,resolved,2026-01-16T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Thane,action_taken,2026-01-16T03:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Pune,closed,2026-01-17T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Pune,fake,2026-01-17T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Mumbai,resolved,2026-01-17T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Nagpur,submitted,2026-01-17T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 4,other,Mumbai,action_taken,2026-01-17T04:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Thane,closed,2026-01-18T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Pune,resolved,2026-01-18T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Nashik,fake,2026-01-18T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nagpur,resolved,2026-01-19T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Thane,resolved,2026-01-20T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Nagpur,resolved,2026-01-21T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Nagpur,under_review,2026-01-21T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Pune,closed,2026-01-22T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Pune,resolved,2026-01-22T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Mumbai,closed,2026-01-22T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Pune,submitted,2026-01-22T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 4,other,Pune,closed,2026-01-22T04:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Pune,resolved,2026-01-23T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Pune,resolved,2026-01-23T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Pune,action_taken,2026-01-23T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Pune,submitted,2026-01-24T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Thane,action_taken,2026-01-24T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Pune,closed,2026-01-24T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Thane,under_review,2026-01-24T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Pune,closed,2026-01-25T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Mumbai,submitted,2026-01-25T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Nagpur,resolved,2026-01-26T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Pune,resolved,2026-01-26T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Nashik,submitted,2026-01-26T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Pune,closed,2026-01-26T03:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 4,pest_contamination,Pune,action_taken,2026-01-26T04:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Pune,resolved,2026-01-27T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Pune,under_review,2026-01-28T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Nashik,resolved,2026-01-28T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nagpur,fake,2026-01-29T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Pune,submitted,2026-01-30T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Mumbai,resolved,2026-01-30T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Mumbai,resolved,2026-01-30T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,action_taken,2026-01-31T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nashik,fake,2026-02-01T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Thane,under_review,2026-02-02T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Mumbai,closed,2026-02-02T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Mumbai,action_taken,2026-02-03T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Nashik,submitted,2026-02-03T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Mumbai,submitted,2026-02-03T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Mumbai,under_review,2026-02-03T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 4,other,Nashik,resolved,2026-02-03T04:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Nagpur,resolved,2026-02-04T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Thane,fake,2026-02-04T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Kolhapur,under_review,2026-02-04T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Nashik,under_review,2026-02-04T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 4,adulteration,Pune,submitted,2026-02-04T04:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Nagpur,fake,2026-02-05T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Nashik,resolved,2026-02-05T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Kolhapur,fake,2026-02-05T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nashik,closed,2026-02-06T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Mumbai,under_review,2026-02-06T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Thane,resolved,2026-02-06T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Pune,under_review,2026-02-07T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Kolhapur,submitted,2026-02-07T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Kolhapur,under_review,2026-02-08T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Pune,submitted,2026-02-08T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Thane,under_review,2026-02-09T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Mumbai,under_review,2026-02-09T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Mumbai,resolved,2026-02-09T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Pune,under_review,2026-02-10T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Mumbai,under_review,2026-02-10T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Pune,submitted,2026-02-10T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Mumbai,under_review,2026-02-10T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Nashik,closed,2026-02-11T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Mumbai,resolved,2026-02-11T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Pune,action_taken,2026-02-11T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Pune,closed,2026-02-12T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Nagpur,closed,2026-02-12T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Pune,under_review,2026-02-12T02:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Pune,closed,2026-02-13T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Kolhapur,fake,2026-02-13T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Mumbai,action_taken,2026-02-14T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Nashik,submitted,2026-02-14T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Kolhapur,fake,2026-02-15T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Mumbai,resolved,2026-02-16T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Pune,submitted,2026-02-16T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Nagpur,under_review,2026-02-16T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Nashik,closed,2026-02-16T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Mumbai,closed,2026-02-17T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nagpur,closed,2026-02-18T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Nagpur,fake,2026-02-18T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Pune,resolved,2026-02-18T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Nagpur,submitted,2026-02-18T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 4,adulteration,Thane,submitted,2026-02-18T04:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Thane,resolved,2026-02-19T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Pune,closed,2026-02-19T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Mumbai,under_review,2026-02-19T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Nagpur,closed,2026-02-20T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Pune,submitted,2026-02-20T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Thane,under_review,2026-02-20T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Nagpur,resolved,2026-02-20T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 4,other,Nashik,resolved,2026-02-20T04:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,under_review,2026-02-21T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Nashik,fake,2026-02-21T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nashik,submitted,2026-02-22T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Mumbai,under_review,2026-02-22T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Thane,submitted,2026-02-22T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Mumbai,resolved,2026-02-23T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Mumbai,submitted,2026-02-23T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Nashik,resolved,2026-02-23T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Nagpur,resolved,2026-02-23T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Thane,resolved,2026-02-24T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Pune,submitted,2026-02-24T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Pune,closed,2026-02-24T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Mumbai,resolved,2026-02-25T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Mumbai,submitted,2026-02-25T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Pune,under_review,2026-02-25T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Mumbai,action_taken,2026-02-26T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Nagpur,under_review,2026-02-26T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Nashik,submitted,2026-02-26T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Thane,closed,2026-02-26T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 4,unhygienic_premises,Mumbai,resolved,2026-02-26T04:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Nagpur,closed,2026-02-27T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Thane,under_review,2026-02-27T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Nashik,under_review,2026-02-27T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nagpur,resolved,2026-02-28T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Pune,closed,2026-02-28T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Mumbai,resolved,2026-02-28T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Mumbai,submitted,2026-02-28T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 4,mislabeling,Mumbai,action_taken,2026-02-28T04:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Thane,closed,2026-03-01T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Nashik,action_taken,2026-03-01T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Pune,resolved,2026-03-01T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Pune,resolved,2026-03-01T03:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Thane,submitted,2026-03-02T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Pune,submitted,2026-03-02T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Mumbai,resolved,2026-03-03T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Pune,submitted,2026-03-03T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Nagpur,submitted,2026-03-03T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Kolhapur,resolved,2026-03-03T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 4,adulteration,Kolhapur,fake,2026-03-03T04:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Kolhapur,resolved,2026-03-04T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Nagpur,submitted,2026-03-04T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Nagpur,resolved,2026-03-04T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Nashik,resolved,2026-03-04T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,closed,2026-03-05T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Pune,submitted,2026-03-05T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Thane,under_review,2026-03-05T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Mumbai,closed,2026-03-05T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 4,mislabeling,Nagpur,closed,2026-03-05T04:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Mumbai,under_review,2026-03-06T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Nagpur,closed,2026-03-06T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Nashik,resolved,2026-03-06T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Thane,resolved,2026-03-06T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 4,mislabeling,Pune,closed,2026-03-06T04:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Mumbai,resolved,2026-03-07T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Pune,resolved,2026-03-07T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Mumbai,under_review,2026-03-07T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Thane,fake,2026-03-07T03:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 4,pest_contamination,Kolhapur,resolved,2026-03-07T04:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nashik,resolved,2026-03-08T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Nashik,closed,2026-03-08T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Pune,resolved,2026-03-08T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Pune,submitted,2026-03-08T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nashik,resolved,2026-03-09T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Nashik,closed,2026-03-09T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Mumbai,resolved,2026-03-09T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Pune,resolved,2026-03-10T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Pune,resolved,2026-03-11T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Mumbai,fake,2026-03-11T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Nashik,action_taken,2026-03-11T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Mumbai,closed,2026-03-11T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 4,unhygienic_premises,Pune,fake,2026-03-11T04:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Kolhapur,fake,2026-03-12T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Kolhapur,submitted,2026-03-12T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Pune,resolved,2026-03-12T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Mumbai,resolved,2026-03-13T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Mumbai,under_review,2026-03-13T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Thane,closed,2026-03-13T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nashik,resolved,2026-03-14T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Kolhapur,resolved,2026-03-15T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Pune,submitted,2026-03-15T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nagpur,resolved,2026-03-16T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Mumbai,under_review,2026-03-16T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Thane,action_taken,2026-03-16T02:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 3,unhygienic_premises,Nashik,resolved,2026-03-16T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 4,other,Pune,submitted,2026-03-16T04:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Nagpur,resolved,2026-03-17T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Nashik,resolved,2026-03-17T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nagpur,closed,2026-03-18T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Pune,submitted,2026-03-18T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Thane,resolved,2026-03-18T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Kolhapur,under_review,2026-03-18T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Thane,resolved,2026-03-19T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Nashik,submitted,2026-03-19T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Thane,resolved,2026-03-19T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Nagpur,fake,2026-03-19T03:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 4,pest_contamination,Kolhapur,closed,2026-03-19T04:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Mumbai,closed,2026-03-20T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Nashik,closed,2026-03-20T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Nashik,under_review,2026-03-20T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Mumbai,resolved,2026-03-20T03:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Kolhapur,under_review,2026-03-21T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Kolhapur,action_taken,2026-03-22T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Thane,fake,2026-03-22T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Mumbai,submitted,2026-03-22T02:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 3,unhygienic_premises,Pune,fake,2026-03-22T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 4,other,Thane,action_taken,2026-03-22T04:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Mumbai,resolved,2026-03-23T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Thane,resolved,2026-03-23T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Mumbai,submitted,2026-03-23T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Thane,fake,2026-03-23T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,resolved,2026-03-24T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Thane,under_review,2026-03-24T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Nagpur,fake,2026-03-24T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Pune,fake,2026-03-24T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nashik,submitted,2026-03-25T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Mumbai,resolved,2026-03-25T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Mumbai,submitted,2026-03-25T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Pune,submitted,2026-03-25T03:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 4,expired_product,Nagpur,resolved,2026-03-25T04:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Mumbai,resolved,2026-03-26T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Kolhapur,submitted,2026-03-27T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Kolhapur,resolved,2026-03-28T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Mumbai,under_review,2026-03-28T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Mumbai,resolved,2026-03-29T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Kolhapur,fake,2026-03-29T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Thane,resolved,2026-03-29T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Mumbai,under_review,2026-03-29T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,resolved,2026-03-30T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Nashik,submitted,2026-03-30T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Mumbai,closed,2026-03-30T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nagpur,closed,2026-03-31T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Thane,action_taken,2026-03-31T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Nashik,resolved,2026-03-31T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,closed,2026-04-01T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Mumbai,submitted,2026-04-01T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Kolhapur,closed,2026-04-01T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Pune,action_taken,2026-04-01T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Thane,closed,2026-04-02T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Kolhapur,resolved,2026-04-02T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Mumbai,submitted,2026-04-02T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,action_taken,2026-04-03T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Nashik,closed,2026-04-03T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Thane,under_review,2026-04-04T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Nashik,under_review,2026-04-05T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Thane,resolved,2026-04-05T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Pune,submitted,2026-04-05T02:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 3,unhygienic_premises,Kolhapur,submitted,2026-04-05T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nagpur,submitted,2026-04-06T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Mumbai,submitted,2026-04-06T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Pune,under_review,2026-04-06T02:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 3,unhygienic_premises,Mumbai,closed,2026-04-06T03:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Mumbai,submitted,2026-04-07T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Pune,resolved,2026-04-07T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nagpur,closed,2026-04-08T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Pune,closed,2026-04-08T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Mumbai,submitted,2026-04-08T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Kolhapur,submitted,2026-04-08T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,resolved,2026-04-09T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Mumbai,action_taken,2026-04-09T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Thane,resolved,2026-04-10T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Thane,resolved,2026-04-10T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Nashik,fake,2026-04-10T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Kolhapur,submitted,2026-04-11T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Pune,under_review,2026-04-11T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Kolhapur,under_review,2026-04-11T02:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Nagpur,resolved,2026-04-12T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Pune,resolved,2026-04-12T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Nagpur,submitted,2026-04-12T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Nagpur,resolved,2026-04-12T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Nashik,resolved,2026-04-13T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nashik,submitted,2026-04-14T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Kolhapur,resolved,2026-04-14T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Pune,resolved,2026-04-14T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Thane,closed,2026-04-14T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Thane,resolved,2026-04-15T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Kolhapur,resolved,2026-04-15T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Thane,closed,2026-04-15T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Pune,action_taken,2026-04-15T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 4,other,Nagpur,action_taken,2026-04-15T04:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Pune,closed,2026-04-16T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Nashik,closed,2026-04-16T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Nagpur,resolved,2026-04-16T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Thane,action_taken,2026-04-16T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 4,adulteration,Nagpur,closed,2026-04-16T04:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Mumbai,submitted,2026-04-17T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Pune,under_review,2026-04-17T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Mumbai,closed,2026-04-17T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Pune,resolved,2026-04-17T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 4,mislabeling,Pune,resolved,2026-04-17T04:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Mumbai,closed,2026-04-18T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Nagpur,fake,2026-04-18T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Nagpur,resolved,2026-04-18T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Nagpur,under_review,2026-04-18T03:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 4,pest_contamination,Mumbai,action_taken,2026-04-18T04:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Mumbai,closed,2026-04-19T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Pune,submitted,2026-04-20T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Kolhapur,submitted,2026-04-20T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Mumbai,action_taken,2026-04-21T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nagpur,submitted,2026-04-22T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Kolhapur,resolved,2026-04-22T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Pune,resolved,2026-04-22T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Pune,under_review,2026-04-22T03:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Nashik,under_review,2026-04-23T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Mumbai,resolved,2026-04-23T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Pune,under_review,2026-04-23T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Kolhapur,fake,2026-04-23T03:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 4,expired_product,Pune,under_review,2026-04-23T04:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,under_review,2026-04-24T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Mumbai,resolved,2026-04-24T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Nagpur,fake,2026-04-25T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Mumbai,closed,2026-04-26T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,resolved,2026-04-27T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Pune,under_review,2026-04-27T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Nashik,closed,2026-04-27T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Pune,closed,2026-04-27T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 4,mislabeling,Mumbai,resolved,2026-04-27T04:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Thane,resolved,2026-04-28T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Pune,resolved,2026-04-28T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Nashik,submitted,2026-04-28T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Kolhapur,fake,2026-04-28T03:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nashik,resolved,2026-04-29T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Pune,submitted,2026-04-29T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Nagpur,resolved,2026-04-29T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Thane,closed,2026-04-29T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Mumbai,resolved,2026-04-30T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Mumbai,resolved,2026-04-30T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Nagpur,closed,2026-04-30T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Thane,resolved,2026-04-30T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Nagpur,under_review,2026-05-01T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nashik,fake,2026-05-02T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Nagpur,closed,2026-05-02T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Kolhapur,closed,2026-05-02T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Pune,resolved,2026-05-02T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 4,unhygienic_premises,Mumbai,fake,2026-05-02T04:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Nagpur,resolved,2026-05-03T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Mumbai,fake,2026-05-03T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Nashik,under_review,2026-05-04T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nashik,submitted,2026-05-05T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Nashik,submitted,2026-05-05T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Mumbai,resolved,2026-05-05T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Nagpur,action_taken,2026-05-05T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 4,unhygienic_premises,Pune,under_review,2026-05-05T04:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Mumbai,resolved,2026-05-06T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Kolhapur,resolved,2026-05-06T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Pune,closed,2026-05-06T02:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 3,unhygienic_premises,Pune,resolved,2026-05-06T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 4,unhygienic_premises,Nagpur,fake,2026-05-06T04:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Pune,submitted,2026-05-07T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Pune,closed,2026-05-08T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nashik,closed,2026-05-09T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Nagpur,resolved,2026-05-09T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Pune,submitted,2026-05-09T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Mumbai,submitted,2026-05-09T03:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Mumbai,fake,2026-05-10T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Mumbai,resolved,2026-05-11T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Mumbai,resolved,2026-05-12T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Nagpur,resolved,2026-05-12T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nagpur,fake,2026-05-13T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Thane,resolved,2026-05-13T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Pune,resolved,2026-05-13T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Thane,fake,2026-05-13T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nagpur,closed,2026-05-14T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Mumbai,action_taken,2026-05-14T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Thane,submitted,2026-05-14T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Kolhapur,resolved,2026-05-14T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 4,adulteration,Pune,fake,2026-05-14T04:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,resolved,2026-05-15T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Pune,submitted,2026-05-15T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Nashik,resolved,2026-05-15T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Pune,submitted,2026-05-15T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 4,unhygienic_premises,Nagpur,under_review,2026-05-15T04:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Pune,resolved,2026-05-16T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Nashik,submitted,2026-05-16T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Kolhapur,submitted,2026-05-17T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nagpur,closed,2026-05-18T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Nashik,action_taken,2026-05-18T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Thane,submitted,2026-05-18T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Mumbai,closed,2026-05-18T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Nashik,closed,2026-05-19T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Mumbai,closed,2026-05-19T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Mumbai,resolved,2026-05-19T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nashik,closed,2026-05-20T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Kolhapur,submitted,2026-05-21T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Mumbai,under_review,2026-05-21T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Pune,submitted,2026-05-21T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Pune,resolved,2026-05-21T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 4,adulteration,Thane,under_review,2026-05-21T04:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nashik,resolved,2026-05-22T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nashik,submitted,2026-05-23T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Mumbai,resolved,2026-05-23T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Nagpur,submitted,2026-05-23T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Nagpur,submitted,2026-05-23T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Pune,submitted,2026-05-24T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Nagpur,submitted,2026-05-25T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Thane,resolved,2026-05-25T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Nagpur,under_review,2026-05-25T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Nagpur,closed,2026-05-26T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Nagpur,resolved,2026-05-26T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Mumbai,under_review,2026-05-26T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Nagpur,action_taken,2026-05-27T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Kolhapur,resolved,2026-05-27T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Mumbai,closed,2026-05-28T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Kolhapur,resolved,2026-05-28T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Pune,action_taken,2026-05-28T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Pune,under_review,2026-05-28T03:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nagpur,under_review,2026-05-29T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nagpur,under_review,2026-05-30T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Pune,closed,2026-05-30T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Pune,submitted,2026-05-30T02:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 3,pest_contamination,Thane,resolved,2026-05-30T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 4,mislabeling,Pune,closed,2026-05-30T04:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nashik,submitted,2026-05-31T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Pune,resolved,2026-05-31T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Mumbai,action_taken,2026-06-01T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Mumbai,resolved,2026-06-01T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Nashik,closed,2026-06-01T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Thane,under_review,2026-06-01T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Pune,closed,2026-06-02T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Nashik,resolved,2026-06-02T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,submitted,2026-06-03T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Mumbai,fake,2026-06-03T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Pune,under_review,2026-06-03T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Thane,action_taken,2026-06-03T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 4,mislabeling,Pune,fake,2026-06-03T04:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Kolhapur,closed,2026-06-04T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Mumbai,resolved,2026-06-04T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Pune,resolved,2026-06-05T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Nagpur,resolved,2026-06-05T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Mumbai,submitted,2026-06-05T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,under_review,2026-06-06T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Nashik,closed,2026-06-07T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Pune,resolved,2026-06-07T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Mumbai,under_review,2026-06-07T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Pune,under_review,2026-06-07T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 4,mislabeling,Nashik,resolved,2026-06-07T04:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Pune,resolved,2026-06-08T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Pune,closed,2026-06-08T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Mumbai,submitted,2026-06-08T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Nashik,closed,2026-06-08T03:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 4,pest_contamination,Nashik,under_review,2026-06-08T04:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Pune,under_review,2026-06-09T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Nashik,action_taken,2026-06-09T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Nagpur,closed,2026-06-09T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Mumbai,submitted,2026-06-09T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 4,other,Pune,fake,2026-06-09T04:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Pune,fake,2026-06-10T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Pune,submitted,2026-06-10T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Kolhapur,closed,2026-06-10T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Pune,submitted,2026-06-11T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Pune,resolved,2026-06-11T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,resolved,2026-06-12T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Kolhapur,fake,2026-06-12T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Nagpur,resolved,2026-06-13T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Thane,resolved,2026-06-13T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Mumbai,resolved,2026-06-13T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Thane,submitted,2026-06-14T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Mumbai,resolved,2026-06-14T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Mumbai,action_taken,2026-06-14T02:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Thane,submitted,2026-06-15T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Mumbai,action_taken,2026-06-15T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 2,expired_product,Nashik,resolved,2026-06-15T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Mumbai,resolved,2026-06-15T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 4,mislabeling,Nashik,closed,2026-06-15T04:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Mumbai,submitted,2026-06-16T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Nashik,closed,2026-06-16T01:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 2,other,Kolhapur,action_taken,2026-06-16T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Nagpur,closed,2026-06-16T03:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 0,other,Nagpur,action_taken,2026-06-17T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Thane,submitted,2026-06-17T01:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 2,mislabeling,Pune,resolved,2026-06-17T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Mumbai,closed,2026-06-17T03:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 4,pest_contamination,Pune,resolved,2026-06-17T04:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Mumbai,submitted,2026-06-18T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Pune,closed,2026-06-18T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Nashik,resolved,2026-06-18T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Pune,resolved,2026-06-18T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Kolhapur,resolved,2026-06-19T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Nagpur,resolved,2026-06-19T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Mumbai,under_review,2026-06-19T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Pune,resolved,2026-06-19T03:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 4,adulteration,Mumbai,under_review,2026-06-19T04:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Thane,action_taken,2026-06-20T00:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 1,unhygienic_premises,Nagpur,submitted,2026-06-20T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Nashik,under_review,2026-06-20T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 3,expired_product,Nagpur,action_taken,2026-06-20T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Nashik,resolved,2026-06-21T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Nagpur,resolved,2026-06-21T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 0,adulteration,Mumbai,fake,2026-06-22T00:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 1,mislabeling,Thane,fake,2026-06-22T01:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 2,pest_contamination,Thane,resolved,2026-06-22T02:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 3,mislabeling,Kolhapur,submitted,2026-06-22T03:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nagpur,under_review,2026-06-23T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Pune,resolved,2026-06-23T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Mumbai,submitted,2026-06-23T02:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 3,unhygienic_premises,Pune,under_review,2026-06-23T03:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 4,pest_contamination,Nashik,resolved,2026-06-23T04:00:00+00:00
+product label has missing ingredients and expiry information at demo vendor 0,mislabeling,Nashik,under_review,2026-06-24T00:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 1,adulteration,Nashik,resolved,2026-06-24T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 0,unhygienic_premises,Kolhapur,resolved,2026-06-25T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Thane,under_review,2026-06-25T01:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Nashik,fake,2026-06-26T00:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 1,expired_product,Nashik,submitted,2026-06-26T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Nashik,resolved,2026-06-26T02:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Pune,submitted,2026-06-27T00:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 1,pest_contamination,Mumbai,action_taken,2026-06-27T01:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 2,adulteration,Thane,resolved,2026-06-27T02:00:00+00:00
+suspected chemical adulteration found in food sample at demo vendor 3,adulteration,Kolhapur,submitted,2026-06-27T03:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 4,unhygienic_premises,Nagpur,submitted,2026-06-27T04:00:00+00:00
+pest infestation and insects found near prepared food at demo vendor 0,pest_contamination,Nashik,closed,2026-06-28T00:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 1,other,Nashik,submitted,2026-06-28T01:00:00+00:00
+unhygienic kitchen and dirty food preparation area at demo vendor 2,unhygienic_premises,Mumbai,under_review,2026-06-28T02:00:00+00:00
+unsafe storage temperature reported by customer at demo vendor 3,other,Mumbai,closed,2026-06-28T03:00:00+00:00
+expired packaged food with spoiled smell at demo vendor 0,expired_product,Mumbai,closed,2026-06-29T00:00:00+00:00

@@ -5,6 +5,7 @@ import Notification from "../models/Notification.js";
 import { findDuplicateMatches, generateTrackingCode, haversineMeters, mapEvidence, publicComplaint } from "../utils/complaints.js";
 import { sendEmail } from "../utils/email.js";
 import { sendSMS } from "../utils/sms.js";
+import { getAnalyticsWithML } from "../../services/AnalyticsService.js";
 
 function parseComplaintBody(body) {
   return {
@@ -571,5 +572,24 @@ export async function getOfficerWorkload(req, res) {
     res.json(workloadData);
   } catch (err) {
     res.status(500).json({ message: "Failed to calculate officer workloads", error: err.message });
+  }
+}
+
+export async function getComplaintAnalytics(req, res) {
+  try {
+    const query = {};
+    if (req.officer.role !== "super_admin") {
+      query.district = { $regex: new RegExp(`^${req.officer.district}$`, "i") };
+    }
+
+    const complaints = await Complaint.find(query)
+      .select("_id category description district status createdAt updatedAt")
+      .lean();
+
+    const data = await getAnalyticsWithML(complaints);
+    res.json(data);
+  } catch (err) {
+    console.error("Failed to generate analytics:", err);
+    res.status(500).json({ message: "Failed to generate analytics", error: err.message });
   }
 }

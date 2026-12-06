@@ -11,7 +11,8 @@ import {
   voteComplaint,
   rateComplaint,
   resubmitComplaint,
-  getOfficerWorkload
+  getOfficerWorkload,
+  getComplaintAnalytics
 } from "../controllers/complaintController.js";
 import { protect } from "../middleware/authMiddleware.js";
 import { protectUser } from "../middleware/userAuthMiddleware.js";
@@ -19,6 +20,7 @@ import { uploadEvidence } from "../middleware/upload.js";
 
 const router = express.Router();
 
+router.get("/analytics", protect, getComplaintAnalytics);
 router.get("/public", listPublicComplaints);
 router.get("/history", protectUser, listMyHistory);
 router.get("/workload", protect, getOfficerWorkload);

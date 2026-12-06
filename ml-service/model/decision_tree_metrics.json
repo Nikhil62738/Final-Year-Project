@@ -1,0 +1,157 @@
+{
+  "model_family": "DecisionTreeClassifier",
+  "dataset_info": {
+    "source": "C:\\Users\\sudhi\\Desktop\\FY MAIN\\Final-Year-Project\\ml-service\\data\\demo_synthetic_complaints.csv",
+    "synthetic_data_used": true,
+    "limitation_note": "Synthetic development demonstration only; metrics are not real-world performance."
+  },
+  "models": {
+    "status": {
+      "evaluation_metrics": {
+        "macro_precision": 0.3241,
+        "macro_recall": 0.3519,
+        "macro_f1": 0.3211,
+        "confusion_matrix": {
+          "labels": [
+            "closed",
+            "fake",
+            "resolved"
+          ],
+          "matrix": [
+            [
+              13,
+              0,
+              7
+            ],
+            [
+              4,
+              1,
+              5
+            ],
+            [
+              16,
+              9,
+              11
+            ]
+          ]
+        },
+        "cross_validation_macro_f1": 0.2931
+      },
+      "dataset_info": {
+        "records": 328,
+        "label": "status",
+        "test_split": "80/20 stratified random_state=42"
+      }
+    },
+    "type": {
+      "evaluation_metrics": {
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": {
+          "labels": [
+            "adulteration",
+            "expired_product",
+            "mislabeling",
+            "other",
+            "pest_contamination",
+            "unhygienic_premises"
+          ],
+          "matrix": [
+            [
+              20,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              17,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              21,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              17,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              19,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              18
+            ]
+          ]
+        },
+        "cross_validation_macro_f1": 1.0
+      },
+      "dataset_info": {
+        "records": 557,
+        "label": "category",
+        "test_split": "80/20 stratified random_state=42"
+      }
+    },
+    "risk": {
+      "evaluation_metrics": {
+        "macro_precision": 0.672,
+        "macro_recall": 0.6905,
+        "macro_f1": 0.6746,
+        "confusion_matrix": {
+          "labels": [
+            "High",
+            "Low",
+            "Medium"
+          ],
+          "matrix": [
+            [
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              3
+            ],
+            [
+              2,
+              2,
+              4
+            ]
+          ]
+        },
+        "cross_validation_macro_f1": 0.4687
+      },
+      "dataset_info": {
+        "records": 108,
+        "label": "following 30-day complaint-volume tertile",
+        "leakage_control": "Features contain only complaint history before each cutoff."
+      }
+    }
+  }
+}

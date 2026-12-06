@@ -37,6 +37,34 @@ Public food-safety complaint reporting and action tracking platform built with *
 
 Open `http://localhost:5173`. The backend is available separately at `http://localhost:5000`.
 
+## Decision Tree analytics (officer Analytics page only)
+
+The protected officer Analytics tab can separately show Decision Tree predictions for open-complaint outcomes, complaint type, and district risk. Actual status, type, district-density, and hotspot counts are never replaced. Predictions are not stored on complaints and are not displayed on submission, tracking, public, or mobile screens.
+
+The bundled severity dataset is synthetic and is not used by the Decision Tree trainer. Supply a verified historical CSV with `description`, `category`, `district`, `status`, and `createdAt`, then train the models. Status training uses only final `resolved`, `closed`, and `fake` records; risk labels are following-30-day volume tertiles and its features use only preceding windows.
+
+The Analytics trend chart also fits ARIMA(1,0,1) to the authorised officer's dated, live complaint-volume history and shows a clearly separated seven-day forecast. It does not produce a forecast unless it has at least 14 days of varying dated history.
+
+In a second terminal, start the ML service before starting the Node API:
+
+```bash
+cd ml-service
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python train_decision_trees.py data/verified_complaints.csv
+python main.py
+```
+
+Set `ML_SERVICE_URL=http://127.0.0.1:8000` in `server/.env` (this is the default). If it is not running, the existing analytics stay available and the Analytics tab shows an ML-unavailable state.
+
+Run the relevant tests with:
+
+```bash
+cd server && npm test
+cd ../ml-service && python -m unittest discover -s tests
+```
+
 ## Deploy separately
 
 1. Deploy the `server` folder as a Node service. Set its `MONGO_URI`, `JWT_SECRET`, other server variables, and `CLIENT_ORIGIN` to the deployed frontend URL.

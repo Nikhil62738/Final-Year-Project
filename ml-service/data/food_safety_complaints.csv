@@ -1,0 +1,601 @@
+category,description,vendor_name,severity
+pest_contamination,Live maggots crawling in mutton curry served at QuickBite Cafe. 3 patrons fell critically ill.,QuickBite Cafe,High
+pest_contamination,Noticed small ants and several fruit flies hovering over open sweets tray at Pooja Dairy Products counter.,Pooja Dairy Products,Medium
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from QuickBite Cafe.,QuickBite Cafe,Medium
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from New Star Chinese.,New Star Chinese,Medium
+adulteration,Chili powder from Royal Sweets & Dairy leaves excessive brick-colored sedimentation in water. Likely adulterated with flour powder.,Royal Sweets & Dairy,Medium
+pest_contamination,Single fly noticed near the entrance door of Golden Bakery bakery.,Golden Bakery,Low
+other,Paper carry bag tore easily when carrying packaged grocery items from Daily Fresh Bakers.,Daily Fresh Bakers,Low
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at New Star Chinese.,New Star Chinese,Low
+mislabeling,Packaged juice claims '100% real fruit juice' but ingredients list shows only 10% fruit pulp and added sugar at Golden Bakery.,Golden Bakery,Medium
+mislabeling,Allergen omission: Product from Shree Krishna Canteen labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,Shree Krishna Canteen,High
+pest_contamination,A small gnat flew around dining table light at Daily Fresh Bakers bistro.,Daily Fresh Bakers,Low
+adulteration,Spices sold at Golden Bakery mixed with lead chromate and toxic dyes. Severe chemical toxicity reported.,Golden Bakery,High
+other,Paper carry bag tore easily when carrying packaged grocery items from Sai Sagar Fast Food.,Sai Sagar Fast Food,Low
+unhygienic_premises,Utensils washed in soapy lukewarm water without clean running water rinse at Ganesh Cold Drinks fast food stall.,Ganesh Cold Drinks,Medium
+adulteration,Paneer and butter adulterated with industrial starch and urea at Pooja Dairy Products. Multiple customers rushed to hospital with poisoning.,Pooja Dairy Products,High
+mislabeling,Missing nutritional information and mandatory FSSAI license number on packaged snacks from Spice Junction.,Spice Junction,Medium
+expired_product,Consuming expired infant baby formula from Pooja Dairy Products resulted in severe diarrhea and ICU admission of baby.,Pooja Dairy Products,High
+expired_product,Packaged fruit juice expired last week was still on front shelves of Pooja Dairy Products supermarket.,Pooja Dairy Products,Medium
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Spice Junction.,Spice Junction,High
+expired_product,"Product expiry date on can from Golden Bakery expires tomorrow, felt it was placed too close to expiry.",Golden Bakery,Low
+adulteration,Salt packet from Highway Treat Dhaba has minor caking and small lumps due to humidity.,Highway Treat Dhaba,Low
+adulteration,Sweet shop City Supermarket using non-edible silver foil (vark) containing high traces of heavy metals.,City Supermarket,High
+adulteration,Spices sold at Sai Sagar Fast Food mixed with lead chromate and toxic dyes. Severe chemical toxicity reported.,Sai Sagar Fast Food,High
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Urban Grocery.,Urban Grocery,Low
+unhygienic_premises,Table was not wiped promptly after previous customer left at Annapurna Hotel.,Annapurna Hotel,Low
+adulteration,Milk purchased from Ganesh Cold Drinks turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Ganesh Cold Drinks,High
+mislabeling,Packaged juice claims '100% real fruit juice' but ingredients list shows only 10% fruit pulp and added sugar at Maharashtra Mart.,Maharashtra Mart,Medium
+other,Plastic wrapper melted into grilled sandwich served at Spice Junction cafeteria counter.,Spice Junction,Medium
+mislabeling,"Gluten-free flour from Urban Grocery heavily contaminated with wheat flour, causing acute emergency in celiac patient.",Urban Grocery,High
+other,Paper carry bag tore easily when carrying packaged grocery items from Sai Sagar Fast Food.,Sai Sagar Fast Food,Low
+unhygienic_premises,Flies swarming over open sauce bottles and uncovered chutney bowls on Maharashtra Mart tables.,Maharashtra Mart,Medium
+expired_product,Yogurt cup bought from New Star Chinese was 6 days past expiry. Sour smell and slight separation of whey.,New Star Chinese,Medium
+pest_contamination,Single fly noticed near the entrance door of Spice Junction bakery.,Spice Junction,Low
+pest_contamination,Noticed small ants and several fruit flies hovering over open sweets tray at Annapurna Hotel counter.,Annapurna Hotel,Medium
+adulteration,Honey bought from Daily Fresh Bakers crystallized completely into thick sugar syrup within three days.,Daily Fresh Bakers,Medium
+mislabeling,Small typo in ingredient list spelling on foreign imported biscuit pack from Maharashtra Mart.,Maharashtra Mart,Low
+other,Food served at QuickBite Cafe was lukewarm and had turned sour by evening. Likely kept unrefrigerated for hours.,QuickBite Cafe,Medium
+unhygienic_premises,Restaurant City Supermarket using contaminated toilet water tank for drinking water and cooking broth.,City Supermarket,High
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at Sai Sagar Fast Food restaurant.,Sai Sagar Fast Food,Low
+expired_product,Yogurt cup bought from Highway Treat Dhaba was 6 days past expiry. Sour smell and slight separation of whey.,Highway Treat Dhaba,Medium
+pest_contamination,Severe rodent infestation with rodent feces all over food prep counters and raw meat cuts at Ganesh Cold Drinks.,Ganesh Cold Drinks,High
+expired_product,"Expired tinned fish caused botulism symptoms, blurred vision, and emergency hospitalization after eating at Sai Sagar Fast Food.",Sai Sagar Fast Food,High
+unhygienic_premises,Dust accumulated on window sills of dining room at Spice Junction cafe.,Spice Junction,Low
+adulteration,Honey bought from Shree Krishna Canteen crystallized completely into thick sugar syrup within three days.,Shree Krishna Canteen,Medium
+adulteration,Milk purchased from Annapurna Hotel turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Annapurna Hotel,High
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Daily Fresh Bakers.,Daily Fresh Bakers,High
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Royal Sweets & Dairy.,Royal Sweets & Dairy,Low
+unhygienic_premises,Flies swarming over open sauce bottles and uncovered chutney bowls on Golden Bakery tables.,Golden Bakery,Medium
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at Shree Krishna Canteen bakery.,Shree Krishna Canteen,High
+mislabeling,Missing nutritional information and mandatory FSSAI license number on packaged snacks from Maharashtra Mart.,Maharashtra Mart,Medium
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at Spice Junction bakery.,Spice Junction,High
+pest_contamination,A small gnat flew around dining table light at Highway Treat Dhaba bistro.,Highway Treat Dhaba,Low
+pest_contamination,Two dead flies found in soup bowl served at Spice Junction. Staff brushed it off dismissively.,Spice Junction,Medium
+other,Shattered glass fragments found baked inside bread loaf from QuickBite Cafe; customer suffered internal mouth and throat cuts.,QuickBite Cafe,High
+adulteration,Salt packet from Maharashtra Mart has minor caking and small lumps due to humidity.,Maharashtra Mart,Low
+adulteration,Loose mustard oil from Pooja Dairy Products has unusually pungent artificial color and pungent burning smell when heated.,Pooja Dairy Products,Medium
+pest_contamination,Saw a single ant crawling on table napkin at Daily Fresh Bakers outdoor dining area.,Daily Fresh Bakers,Low
+pest_contamination,Dead rat carcass discovered floating inside sambar vessel in kitchen of Daily Fresh Bakers. Extremely hazardous bio-risk.,Daily Fresh Bakers,High
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Urban Grocery.,Urban Grocery,Low
+other,Paper carry bag tore easily when carrying packaged grocery items from Daily Fresh Bakers.,Daily Fresh Bakers,Low
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Royal Sweets & Dairy.,Royal Sweets & Dairy,Low
+adulteration,Loose mustard oil from Daily Fresh Bakers has unusually pungent artificial color and pungent burning smell when heated.,Daily Fresh Bakers,Medium
+expired_product,Meat packets expired 3 months ago repackaged with fake expiry stickers at Shree Krishna Canteen. Meat was black and toxic.,Shree Krishna Canteen,High
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from City Supermarket.,City Supermarket,Medium
+unhygienic_premises,Dust accumulated on window sills of dining room at Annapurna Hotel cafe.,Annapurna Hotel,Low
+expired_product,Bread packet purchased from Sai Sagar Fast Food was past its best before date by 4 days with green fungal spots beginning to appear.,Sai Sagar Fast Food,Medium
+unhygienic_premises,Server at Annapurna Hotel did not wear hand gloves while handing out paper tissue and spoon.,Annapurna Hotel,Low
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at Shree Krishna Canteen.,Shree Krishna Canteen,Low
+adulteration,Honey bought from Ganesh Cold Drinks crystallized completely into thick sugar syrup within three days.,Ganesh Cold Drinks,Medium
+unhygienic_premises,Food handlers at Annapurna Hotel not wearing aprons or caps. Smoking near food serving counter.,Annapurna Hotel,Medium
+expired_product,Bread packet purchased from Daily Fresh Bakers was past its best before date by 4 days with green fungal spots beginning to appear.,Daily Fresh Bakers,Medium
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at New Star Chinese.,New Star Chinese,High
+adulteration,Honey bought from Spice Junction crystallized completely into thick sugar syrup within three days.,Spice Junction,Medium
+other,Paper carry bag tore easily when carrying packaged grocery items from QuickBite Cafe.,QuickBite Cafe,Low
+adulteration,The tea leaves from Urban Grocery taste weak and diluted compared to normal brand flavor.,Urban Grocery,Low
+mislabeling,Allergen omission: Product from QuickBite Cafe labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,QuickBite Cafe,High
+expired_product,Best before date on dry pasta from Maharashtra Mart is barely a week away.,Maharashtra Mart,Low
+unhygienic_premises,Raw sewage pipe leaking directly over uncovered food prep area and cooking cauldrons at Daily Fresh Bakers.,Daily Fresh Bakers,High
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at Urban Grocery bakery.,Urban Grocery,High
+pest_contamination,Weevils and small grain beetles seen inside rice and pulse jars displayed at Ganesh Cold Drinks store.,Ganesh Cold Drinks,Medium
+mislabeling,Packaged juice claims '100% real fruit juice' but ingredients list shows only 10% fruit pulp and added sugar at Maharashtra Mart.,Maharashtra Mart,Medium
+pest_contamination,Two dead flies found in soup bowl served at Daily Fresh Bakers. Staff brushed it off dismissively.,Daily Fresh Bakers,Medium
+expired_product,"Expired tinned fish caused botulism symptoms, blurred vision, and emergency hospitalization after eating at Ganesh Cold Drinks.",Ganesh Cold Drinks,High
+mislabeling,"Gluten-free flour from Spice Junction heavily contaminated with wheat flour, causing acute emergency in celiac patient.",Spice Junction,High
+expired_product,Best before date on dry pasta from Shree Krishna Canteen is barely a week away.,Shree Krishna Canteen,Low
+pest_contamination,Single fly noticed near the entrance door of Shree Krishna Canteen bakery.,Shree Krishna Canteen,Low
+mislabeling,Packaged juice claims '100% real fruit juice' but ingredients list shows only 10% fruit pulp and added sugar at Royal Sweets & Dairy.,Royal Sweets & Dairy,Medium
+unhygienic_premises,Table was not wiped promptly after previous customer left at Golden Bakery.,Golden Bakery,Low
+mislabeling,Allergen omission: Product from Annapurna Hotel labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,Annapurna Hotel,High
+other,Shattered glass fragments found baked inside bread loaf from Urban Grocery; customer suffered internal mouth and throat cuts.,Urban Grocery,High
+adulteration,Milk purchased from Sai Sagar Fast Food turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Sai Sagar Fast Food,High
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Shree Krishna Canteen.,Shree Krishna Canteen,Low
+other,Plastic wrapper melted into grilled sandwich served at Golden Bakery cafeteria counter.,Golden Bakery,Medium
+mislabeling,Net weight listed as 500g on packet from New Star Chinese but weighed barely 380g when checked on scale.,New Star Chinese,Medium
+adulteration,Honey bought from Sai Sagar Fast Food crystallized completely into thick sugar syrup within three days.,Sai Sagar Fast Food,Medium
+adulteration,Honey bought from City Supermarket crystallized completely into thick sugar syrup within three days.,City Supermarket,Medium
+mislabeling,Allergen omission: Product from Royal Sweets & Dairy labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,Royal Sweets & Dairy,High
+adulteration,Salt packet from Golden Bakery has minor caking and small lumps due to humidity.,Golden Bakery,Low
+mislabeling,Allergen omission: Product from New Star Chinese labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,New Star Chinese,High
+unhygienic_premises,Raw sewage pipe leaking directly over uncovered food prep area and cooking cauldrons at Shree Krishna Canteen.,Shree Krishna Canteen,High
+pest_contamination,Weevils and small grain beetles seen inside rice and pulse jars displayed at New Star Chinese store.,New Star Chinese,Medium
+adulteration,Ghee sold at Royal Sweets & Dairy seems adulterated with excessive vegetable vanaspati wax. Lacks authentic aroma and curdles weirdly.,Royal Sweets & Dairy,Medium
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Highway Treat Dhaba.,Highway Treat Dhaba,Low
+adulteration,The tea leaves from Highway Treat Dhaba taste weak and diluted compared to normal brand flavor.,Highway Treat Dhaba,Low
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from Golden Bakery.,Golden Bakery,Medium
+pest_contamination,Live maggots crawling in mutton curry served at Highway Treat Dhaba. 3 patrons fell critically ill.,Highway Treat Dhaba,High
+adulteration,Found toxic chemical powder mixed in cooking oil at Spice Junction. Customers complained of burning throat and intense abdominal spasms.,Spice Junction,High
+adulteration,Mineral water bottles at Ganesh Cold Drinks contaminated with chemical solvent odor. Caused immediate vomiting and nausea.,Ganesh Cold Drinks,High
+unhygienic_premises,Raw sewage pipe leaking directly over uncovered food prep area and cooking cauldrons at Golden Bakery.,Golden Bakery,High
+pest_contamination,Noticed small ants and several fruit flies hovering over open sweets tray at Spice Junction counter.,Spice Junction,Medium
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at Annapurna Hotel.,Annapurna Hotel,Low
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Highway Treat Dhaba.,Highway Treat Dhaba,Low
+adulteration,Loose mustard oil from Ganesh Cold Drinks has unusually pungent artificial color and pungent burning smell when heated.,Ganesh Cold Drinks,Medium
+unhygienic_premises,Utensils washed in soapy lukewarm water without clean running water rinse at QuickBite Cafe fast food stall.,QuickBite Cafe,Medium
+expired_product,Dairy products expired 4 weeks ago sold at Royal Sweets & Dairy. Severe food poisoning outbreak affecting 12 hostel students.,Royal Sweets & Dairy,High
+pest_contamination,Fried snack from Highway Treat Dhaba had deep-fried lizard inside. Customer suffered severe vomiting and shock.,Highway Treat Dhaba,High
+unhygienic_premises,Stagnant drainage overflow inside kitchen area surrounded by raw poultry and exposed salads at Golden Bakery.,Golden Bakery,High
+other,Shattered glass fragments found baked inside bread loaf from Maharashtra Mart; customer suffered internal mouth and throat cuts.,Maharashtra Mart,High
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from Spice Junction.,Spice Junction,Medium
+pest_contamination,A small gnat flew around dining table light at Daily Fresh Bakers bistro.,Daily Fresh Bakers,Low
+mislabeling,Net weight listed as 500g on packet from Ganesh Cold Drinks but weighed barely 380g when checked on scale.,Ganesh Cold Drinks,Medium
+mislabeling,Allergen omission: Product from City Supermarket labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,City Supermarket,High
+other,Plastic wrapper melted into grilled sandwich served at Golden Bakery cafeteria counter.,Golden Bakery,Medium
+pest_contamination,Fried snack from Sai Sagar Fast Food had deep-fried lizard inside. Customer suffered severe vomiting and shock.,Sai Sagar Fast Food,High
+mislabeling,Missing nutritional information and mandatory FSSAI license number on packaged snacks from Pooja Dairy Products.,Pooja Dairy Products,Medium
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at Highway Treat Dhaba restaurant.,Highway Treat Dhaba,Low
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Golden Bakery.,Golden Bakery,Low
+adulteration,Paneer and butter adulterated with industrial starch and urea at Maharashtra Mart. Multiple customers rushed to hospital with poisoning.,Maharashtra Mart,High
+pest_contamination,Noticed small ants and several fruit flies hovering over open sweets tray at Daily Fresh Bakers counter.,Daily Fresh Bakers,Medium
+adulteration,The tea leaves from City Supermarket taste weak and diluted compared to normal brand flavor.,City Supermarket,Low
+mislabeling,"Gluten-free flour from QuickBite Cafe heavily contaminated with wheat flour, causing acute emergency in celiac patient.",QuickBite Cafe,High
+unhygienic_premises,Server at Royal Sweets & Dairy did not wear hand gloves while handing out paper tissue and spoon.,Royal Sweets & Dairy,Low
+mislabeling,Missing nutritional information and mandatory FSSAI license number on packaged snacks from Royal Sweets & Dairy.,Royal Sweets & Dairy,Medium
+adulteration,The tea leaves from Royal Sweets & Dairy taste weak and diluted compared to normal brand flavor.,Royal Sweets & Dairy,Low
+expired_product,"Expired tinned fish caused botulism symptoms, blurred vision, and emergency hospitalization after eating at Maharashtra Mart.",Maharashtra Mart,High
+pest_contamination,Live maggots crawling in mutton curry served at Highway Treat Dhaba. 3 patrons fell critically ill.,Highway Treat Dhaba,High
+pest_contamination,Fried snack from Annapurna Hotel had deep-fried lizard inside. Customer suffered severe vomiting and shock.,Annapurna Hotel,High
+pest_contamination,Two dead flies found in soup bowl served at Urban Grocery. Staff brushed it off dismissively.,Urban Grocery,Medium
+mislabeling,Small typo in ingredient list spelling on foreign imported biscuit pack from Ganesh Cold Drinks.,Ganesh Cold Drinks,Low
+unhygienic_premises,Food handlers at QuickBite Cafe not wearing aprons or caps. Smoking near food serving counter.,QuickBite Cafe,Medium
+pest_contamination,Two dead flies found in soup bowl served at Urban Grocery. Staff brushed it off dismissively.,Urban Grocery,Medium
+mislabeling,"Gluten-free flour from Pooja Dairy Products heavily contaminated with wheat flour, causing acute emergency in celiac patient.",Pooja Dairy Products,High
+adulteration,Ghee sold at Royal Sweets & Dairy seems adulterated with excessive vegetable vanaspati wax. Lacks authentic aroma and curdles weirdly.,Royal Sweets & Dairy,Medium
+adulteration,Salt packet from Daily Fresh Bakers has minor caking and small lumps due to humidity.,Daily Fresh Bakers,Low
+unhygienic_premises,Food handlers at City Supermarket not wearing aprons or caps. Smoking near food serving counter.,City Supermarket,Medium
+unhygienic_premises,Table was not wiped promptly after previous customer left at Urban Grocery.,Urban Grocery,Low
+unhygienic_premises,Kitchen floor at Spice Junction was muddy and greasy with uncleaned food spills and overflowing dustbins.,Spice Junction,Medium
+expired_product,Yogurt cup bought from City Supermarket was 6 days past expiry. Sour smell and slight separation of whey.,City Supermarket,Medium
+adulteration,Milk purchased from New Star Chinese turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,New Star Chinese,High
+expired_product,Bread packet purchased from Annapurna Hotel was past its best before date by 4 days with green fungal spots beginning to appear.,Annapurna Hotel,Medium
+other,Food was served colder than expected at New Star Chinese. Staff took long to replace it.,New Star Chinese,Low
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from Golden Bakery.,Golden Bakery,Medium
+adulteration,Found toxic chemical powder mixed in cooking oil at Royal Sweets & Dairy. Customers complained of burning throat and intense abdominal spasms.,Royal Sweets & Dairy,High
+adulteration,Sweet shop Royal Sweets & Dairy using non-edible silver foil (vark) containing high traces of heavy metals.,Royal Sweets & Dairy,High
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at Annapurna Hotel bakery.,Annapurna Hotel,High
+pest_contamination,Saw a single ant crawling on table napkin at Annapurna Hotel outdoor dining area.,Annapurna Hotel,Low
+other,Food was served colder than expected at Spice Junction. Staff took long to replace it.,Spice Junction,Low
+other,Food served at City Supermarket was lukewarm and had turned sour by evening. Likely kept unrefrigerated for hours.,City Supermarket,Medium
+adulteration,Spices sold at New Star Chinese mixed with lead chromate and toxic dyes. Severe chemical toxicity reported.,New Star Chinese,High
+adulteration,The tea leaves from Daily Fresh Bakers taste weak and diluted compared to normal brand flavor.,Daily Fresh Bakers,Low
+mislabeling,Infant cereal from QuickBite Cafe had false zero-sugar claims while testing positive for heavy sugar and chemical preservative.,QuickBite Cafe,High
+pest_contamination,Dead rat carcass discovered floating inside sambar vessel in kitchen of Golden Bakery. Extremely hazardous bio-risk.,Golden Bakery,High
+other,Plastic wrapper melted into grilled sandwich served at Highway Treat Dhaba cafeteria counter.,Highway Treat Dhaba,Medium
+expired_product,Best before date on dry pasta from Ganesh Cold Drinks is barely a week away.,Ganesh Cold Drinks,Low
+adulteration,Spices sold at Ganesh Cold Drinks mixed with lead chromate and toxic dyes. Severe chemical toxicity reported.,Ganesh Cold Drinks,High
+expired_product,Packaged fruit juice expired last week was still on front shelves of Daily Fresh Bakers supermarket.,Daily Fresh Bakers,Medium
+mislabeling,Packaged juice claims '100% real fruit juice' but ingredients list shows only 10% fruit pulp and added sugar at City Supermarket.,City Supermarket,Medium
+pest_contamination,A small gnat flew around dining table light at City Supermarket bistro.,City Supermarket,Low
+unhygienic_premises,Raw sewage pipe leaking directly over uncovered food prep area and cooking cauldrons at Maharashtra Mart.,Maharashtra Mart,High
+unhygienic_premises,Food handlers at Highway Treat Dhaba not wearing aprons or caps. Smoking near food serving counter.,Highway Treat Dhaba,Medium
+adulteration,The tea leaves from Highway Treat Dhaba taste weak and diluted compared to normal brand flavor.,Highway Treat Dhaba,Low
+unhygienic_premises,Server at Urban Grocery did not wear hand gloves while handing out paper tissue and spoon.,Urban Grocery,Low
+expired_product,Consuming expired infant baby formula from Sai Sagar Fast Food resulted in severe diarrhea and ICU admission of baby.,Sai Sagar Fast Food,High
+unhygienic_premises,Food handlers at Ganesh Cold Drinks not wearing aprons or caps. Smoking near food serving counter.,Ganesh Cold Drinks,Medium
+adulteration,Chili powder from Maharashtra Mart leaves excessive brick-colored sedimentation in water. Likely adulterated with flour powder.,Maharashtra Mart,Medium
+unhygienic_premises,Server at New Star Chinese did not wear hand gloves while handing out paper tissue and spoon.,New Star Chinese,Low
+other,Paper carry bag tore easily when carrying packaged grocery items from Annapurna Hotel.,Annapurna Hotel,Low
+adulteration,Honey bought from Maharashtra Mart crystallized completely into thick sugar syrup within three days.,Maharashtra Mart,Medium
+pest_contamination,Two dead flies found in soup bowl served at Pooja Dairy Products. Staff brushed it off dismissively.,Pooja Dairy Products,Medium
+other,Plastic wrapper melted into grilled sandwich served at Royal Sweets & Dairy cafeteria counter.,Royal Sweets & Dairy,Medium
+expired_product,Yogurt cup bought from Spice Junction was 6 days past expiry. Sour smell and slight separation of whey.,Spice Junction,Medium
+adulteration,Salt packet from Annapurna Hotel has minor caking and small lumps due to humidity.,Annapurna Hotel,Low
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Urban Grocery.,Urban Grocery,Low
+adulteration,Chili powder from Pooja Dairy Products leaves excessive brick-colored sedimentation in water. Likely adulterated with flour powder.,Pooja Dairy Products,Medium
+mislabeling,Manufacture date stamped on packet is printed in future date at Spice Junction. Deceptive stamping.,Spice Junction,Medium
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Maharashtra Mart.,Maharashtra Mart,Low
+expired_product,Best before date on dry pasta from Urban Grocery is barely a week away.,Urban Grocery,Low
+unhygienic_premises,Stagnant drainage overflow inside kitchen area surrounded by raw poultry and exposed salads at Royal Sweets & Dairy.,Royal Sweets & Dairy,High
+other,Paper cup had a minor fold on the rim when coffee was poured at Ganesh Cold Drinks kiosk.,Ganesh Cold Drinks,Low
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from Shree Krishna Canteen.,Shree Krishna Canteen,Medium
+unhygienic_premises,Restaurant Highway Treat Dhaba using contaminated toilet water tank for drinking water and cooking broth.,Highway Treat Dhaba,High
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at QuickBite Cafe.,QuickBite Cafe,Low
+mislabeling,Allergen omission: Product from Royal Sweets & Dairy labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,Royal Sweets & Dairy,High
+expired_product,Yogurt cup bought from Golden Bakery was 6 days past expiry. Sour smell and slight separation of whey.,Golden Bakery,Medium
+other,Paper cup had a minor fold on the rim when coffee was poured at Daily Fresh Bakers kiosk.,Daily Fresh Bakers,Low
+other,Paper cup had a minor fold on the rim when coffee was poured at Highway Treat Dhaba kiosk.,Highway Treat Dhaba,Low
+other,Paper carry bag tore easily when carrying packaged grocery items from Shree Krishna Canteen.,Shree Krishna Canteen,Low
+expired_product,Packaged fruit juice expired last week was still on front shelves of Ganesh Cold Drinks supermarket.,Ganesh Cold Drinks,Medium
+mislabeling,Small typo in ingredient list spelling on foreign imported biscuit pack from New Star Chinese.,New Star Chinese,Low
+unhygienic_premises,Dust accumulated on window sills of dining room at Royal Sweets & Dairy cafe.,Royal Sweets & Dairy,Low
+pest_contamination,A small gnat flew around dining table light at Urban Grocery bistro.,Urban Grocery,Low
+other,Food served at Golden Bakery was lukewarm and had turned sour by evening. Likely kept unrefrigerated for hours.,Golden Bakery,Medium
+expired_product,Meat packets expired 3 months ago repackaged with fake expiry stickers at Urban Grocery. Meat was black and toxic.,Urban Grocery,High
+expired_product,"Product expiry date on can from Urban Grocery expires tomorrow, felt it was placed too close to expiry.",Urban Grocery,Low
+adulteration,Honey bought from Pooja Dairy Products crystallized completely into thick sugar syrup within three days.,Pooja Dairy Products,Medium
+expired_product,Meat packets expired 3 months ago repackaged with fake expiry stickers at Shree Krishna Canteen. Meat was black and toxic.,Shree Krishna Canteen,High
+adulteration,Found toxic chemical powder mixed in cooking oil at Highway Treat Dhaba. Customers complained of burning throat and intense abdominal spasms.,Highway Treat Dhaba,High
+mislabeling,Small typo in ingredient list spelling on foreign imported biscuit pack from Urban Grocery.,Urban Grocery,Low
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Annapurna Hotel.,Annapurna Hotel,High
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Shree Krishna Canteen.,Shree Krishna Canteen,Low
+other,Food served at Highway Treat Dhaba was lukewarm and had turned sour by evening. Likely kept unrefrigerated for hours.,Highway Treat Dhaba,Medium
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Shree Krishna Canteen.,Shree Krishna Canteen,High
+unhygienic_premises,Food handlers at Ganesh Cold Drinks not wearing aprons or caps. Smoking near food serving counter.,Ganesh Cold Drinks,Medium
+adulteration,Mineral water bottles at City Supermarket contaminated with chemical solvent odor. Caused immediate vomiting and nausea.,City Supermarket,High
+adulteration,Paneer and butter adulterated with industrial starch and urea at Golden Bakery. Multiple customers rushed to hospital with poisoning.,Golden Bakery,High
+expired_product,Packaged fruit juice expired last week was still on front shelves of Golden Bakery supermarket.,Golden Bakery,Medium
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from Ganesh Cold Drinks.,Ganesh Cold Drinks,Medium
+mislabeling,Missing nutritional information and mandatory FSSAI license number on packaged snacks from Shree Krishna Canteen.,Shree Krishna Canteen,Medium
+adulteration,The tea leaves from Ganesh Cold Drinks taste weak and diluted compared to normal brand flavor.,Ganesh Cold Drinks,Low
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at Urban Grocery.,Urban Grocery,Low
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Golden Bakery.,Golden Bakery,High
+expired_product,Packaged fruit juice expired last week was still on front shelves of Highway Treat Dhaba supermarket.,Highway Treat Dhaba,Medium
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from Shree Krishna Canteen.,Shree Krishna Canteen,Medium
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at Daily Fresh Bakers bakery.,Daily Fresh Bakers,High
+expired_product,Bread packet purchased from QuickBite Cafe was past its best before date by 4 days with green fungal spots beginning to appear.,QuickBite Cafe,Medium
+pest_contamination,A small gnat flew around dining table light at Shree Krishna Canteen bistro.,Shree Krishna Canteen,Low
+unhygienic_premises,Dust accumulated on window sills of dining room at Sai Sagar Fast Food cafe.,Sai Sagar Fast Food,Low
+mislabeling,"Gluten-free flour from New Star Chinese heavily contaminated with wheat flour, causing acute emergency in celiac patient.",New Star Chinese,High
+adulteration,Milk purchased from Golden Bakery turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Golden Bakery,High
+other,Paper cup had a minor fold on the rim when coffee was poured at Spice Junction kiosk.,Spice Junction,Low
+other,Food served at City Supermarket was lukewarm and had turned sour by evening. Likely kept unrefrigerated for hours.,City Supermarket,Medium
+pest_contamination,Saw a single ant crawling on table napkin at Shree Krishna Canteen outdoor dining area.,Shree Krishna Canteen,Low
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Royal Sweets & Dairy.,Royal Sweets & Dairy,Low
+mislabeling,Manufacture date stamped on packet is printed in future date at Shree Krishna Canteen. Deceptive stamping.,Shree Krishna Canteen,Medium
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Daily Fresh Bakers.,Daily Fresh Bakers,High
+pest_contamination,A small gnat flew around dining table light at City Supermarket bistro.,City Supermarket,Low
+other,Paper cup had a minor fold on the rim when coffee was poured at QuickBite Cafe kiosk.,QuickBite Cafe,Low
+mislabeling,Infant cereal from Spice Junction had false zero-sugar claims while testing positive for heavy sugar and chemical preservative.,Spice Junction,High
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from Pooja Dairy Products.,Pooja Dairy Products,Medium
+pest_contamination,Noticed small ants and several fruit flies hovering over open sweets tray at City Supermarket counter.,City Supermarket,Medium
+mislabeling,Net weight listed as 500g on packet from Pooja Dairy Products but weighed barely 380g when checked on scale.,Pooja Dairy Products,Medium
+mislabeling,"Gluten-free flour from Ganesh Cold Drinks heavily contaminated with wheat flour, causing acute emergency in celiac patient.",Ganesh Cold Drinks,High
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at New Star Chinese.,New Star Chinese,Low
+adulteration,Milk purchased from Daily Fresh Bakers turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Daily Fresh Bakers,High
+adulteration,Loose mustard oil from Pooja Dairy Products has unusually pungent artificial color and pungent burning smell when heated.,Pooja Dairy Products,Medium
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from Pooja Dairy Products.,Pooja Dairy Products,Medium
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Daily Fresh Bakers.,Daily Fresh Bakers,High
+pest_contamination,Fried snack from Annapurna Hotel had deep-fried lizard inside. Customer suffered severe vomiting and shock.,Annapurna Hotel,High
+mislabeling,Allergen omission: Product from Highway Treat Dhaba labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,Highway Treat Dhaba,High
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Royal Sweets & Dairy.,Royal Sweets & Dairy,High
+expired_product,Bread packet purchased from Annapurna Hotel was past its best before date by 4 days with green fungal spots beginning to appear.,Annapurna Hotel,Medium
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Royal Sweets & Dairy.,Royal Sweets & Dairy,High
+other,Paper cup had a minor fold on the rim when coffee was poured at Maharashtra Mart kiosk.,Maharashtra Mart,Low
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Pooja Dairy Products.,Pooja Dairy Products,Low
+adulteration,Chili powder from Highway Treat Dhaba leaves excessive brick-colored sedimentation in water. Likely adulterated with flour powder.,Highway Treat Dhaba,Medium
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from Ganesh Cold Drinks.,Ganesh Cold Drinks,Medium
+pest_contamination,Dead rat carcass discovered floating inside sambar vessel in kitchen of Spice Junction. Extremely hazardous bio-risk.,Spice Junction,High
+other,Food was served colder than expected at Spice Junction. Staff took long to replace it.,Spice Junction,Low
+other,Food was served colder than expected at QuickBite Cafe. Staff took long to replace it.,QuickBite Cafe,Low
+adulteration,Found toxic chemical powder mixed in cooking oil at Urban Grocery. Customers complained of burning throat and intense abdominal spasms.,Urban Grocery,High
+unhygienic_premises,Restaurant Ganesh Cold Drinks using contaminated toilet water tank for drinking water and cooking broth.,Ganesh Cold Drinks,High
+other,Food was served colder than expected at Highway Treat Dhaba. Staff took long to replace it.,Highway Treat Dhaba,Low
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at City Supermarket restaurant.,City Supermarket,Low
+pest_contamination,Severe rodent infestation with rodent feces all over food prep counters and raw meat cuts at Shree Krishna Canteen.,Shree Krishna Canteen,High
+other,Industrial machine grease and metal shaving contamination in cooked dal at Annapurna Hotel. Multiple patrons fell ill.,Annapurna Hotel,High
+unhygienic_premises,Server at Maharashtra Mart did not wear hand gloves while handing out paper tissue and spoon.,Maharashtra Mart,Low
+adulteration,Mineral water bottles at QuickBite Cafe contaminated with chemical solvent odor. Caused immediate vomiting and nausea.,QuickBite Cafe,High
+unhygienic_premises,Restaurant Pooja Dairy Products using contaminated toilet water tank for drinking water and cooking broth.,Pooja Dairy Products,High
+mislabeling,Price sticker overlapped the manufacturing month on candy box at QuickBite Cafe.,QuickBite Cafe,Low
+adulteration,Milk purchased from Spice Junction turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Spice Junction,High
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Highway Treat Dhaba.,Highway Treat Dhaba,Low
+pest_contamination,Fried snack from City Supermarket had deep-fried lizard inside. Customer suffered severe vomiting and shock.,City Supermarket,High
+unhygienic_premises,Raw sewage pipe leaking directly over uncovered food prep area and cooking cauldrons at Pooja Dairy Products.,Pooja Dairy Products,High
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from Spice Junction.,Spice Junction,Medium
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Maharashtra Mart.,Maharashtra Mart,Low
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at Royal Sweets & Dairy bakery.,Royal Sweets & Dairy,High
+other,Paper carry bag tore easily when carrying packaged grocery items from Daily Fresh Bakers.,Daily Fresh Bakers,Low
+pest_contamination,Fried snack from Royal Sweets & Dairy had deep-fried lizard inside. Customer suffered severe vomiting and shock.,Royal Sweets & Dairy,High
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at Daily Fresh Bakers restaurant.,Daily Fresh Bakers,Low
+expired_product,Consuming expired infant baby formula from Royal Sweets & Dairy resulted in severe diarrhea and ICU admission of baby.,Royal Sweets & Dairy,High
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at New Star Chinese restaurant.,New Star Chinese,Low
+adulteration,Loose mustard oil from Ganesh Cold Drinks has unusually pungent artificial color and pungent burning smell when heated.,Ganesh Cold Drinks,Medium
+pest_contamination,Weevils and small grain beetles seen inside rice and pulse jars displayed at City Supermarket store.,City Supermarket,Medium
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Pooja Dairy Products.,Pooja Dairy Products,Low
+mislabeling,Infant cereal from Shree Krishna Canteen had false zero-sugar claims while testing positive for heavy sugar and chemical preservative.,Shree Krishna Canteen,High
+unhygienic_premises,Food handlers at Sai Sagar Fast Food not wearing aprons or caps. Smoking near food serving counter.,Sai Sagar Fast Food,Medium
+expired_product,"Product expiry date on can from Sai Sagar Fast Food expires tomorrow, felt it was placed too close to expiry.",Sai Sagar Fast Food,Low
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Golden Bakery.,Golden Bakery,Low
+adulteration,Found toxic chemical powder mixed in cooking oil at Royal Sweets & Dairy. Customers complained of burning throat and intense abdominal spasms.,Royal Sweets & Dairy,High
+expired_product,Best before date on dry pasta from Spice Junction is barely a week away.,Spice Junction,Low
+expired_product,"Expired tinned fish caused botulism symptoms, blurred vision, and emergency hospitalization after eating at Highway Treat Dhaba.",Highway Treat Dhaba,High
+pest_contamination,Severe rodent infestation with rodent feces all over food prep counters and raw meat cuts at Royal Sweets & Dairy.,Royal Sweets & Dairy,High
+mislabeling,Small typo in ingredient list spelling on foreign imported biscuit pack from New Star Chinese.,New Star Chinese,Low
+unhygienic_premises,Food handlers at City Supermarket not wearing aprons or caps. Smoking near food serving counter.,City Supermarket,Medium
+expired_product,Best before date on dry pasta from Royal Sweets & Dairy is barely a week away.,Royal Sweets & Dairy,Low
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at Pooja Dairy Products restaurant.,Pooja Dairy Products,Low
+other,Industrial machine grease and metal shaving contamination in cooked dal at Sai Sagar Fast Food. Multiple patrons fell ill.,Sai Sagar Fast Food,High
+other,Food served at Maharashtra Mart was lukewarm and had turned sour by evening. Likely kept unrefrigerated for hours.,Maharashtra Mart,Medium
+adulteration,Chili powder from City Supermarket leaves excessive brick-colored sedimentation in water. Likely adulterated with flour powder.,City Supermarket,Medium
+other,Shattered glass fragments found baked inside bread loaf from City Supermarket; customer suffered internal mouth and throat cuts.,City Supermarket,High
+unhygienic_premises,Server at QuickBite Cafe did not wear hand gloves while handing out paper tissue and spoon.,QuickBite Cafe,Low
+unhygienic_premises,Stagnant drainage overflow inside kitchen area surrounded by raw poultry and exposed salads at Royal Sweets & Dairy.,Royal Sweets & Dairy,High
+adulteration,Mineral water bottles at Maharashtra Mart contaminated with chemical solvent odor. Caused immediate vomiting and nausea.,Maharashtra Mart,High
+other,Plastic wrapper melted into grilled sandwich served at New Star Chinese cafeteria counter.,New Star Chinese,Medium
+mislabeling,Small typo in ingredient list spelling on foreign imported biscuit pack from Urban Grocery.,Urban Grocery,Low
+expired_product,Bread packet purchased from Shree Krishna Canteen was past its best before date by 4 days with green fungal spots beginning to appear.,Shree Krishna Canteen,Medium
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Pooja Dairy Products.,Pooja Dairy Products,Low
+adulteration,Honey bought from Pooja Dairy Products crystallized completely into thick sugar syrup within three days.,Pooja Dairy Products,Medium
+pest_contamination,Saw a single ant crawling on table napkin at Golden Bakery outdoor dining area.,Golden Bakery,Low
+adulteration,Sweet shop Urban Grocery using non-edible silver foil (vark) containing high traces of heavy metals.,Urban Grocery,High
+pest_contamination,Saw a single ant crawling on table napkin at Maharashtra Mart outdoor dining area.,Maharashtra Mart,Low
+unhygienic_premises,Server at Spice Junction did not wear hand gloves while handing out paper tissue and spoon.,Spice Junction,Low
+adulteration,Milk purchased from Golden Bakery turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Golden Bakery,High
+expired_product,Bread packet purchased from Golden Bakery was past its best before date by 4 days with green fungal spots beginning to appear.,Golden Bakery,Medium
+mislabeling,Small typo in ingredient list spelling on foreign imported biscuit pack from QuickBite Cafe.,QuickBite Cafe,Low
+expired_product,Bread packet purchased from Maharashtra Mart was past its best before date by 4 days with green fungal spots beginning to appear.,Maharashtra Mart,Medium
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Maharashtra Mart.,Maharashtra Mart,High
+pest_contamination,Dead mouse found in soft drink bottle purchased sealed from Golden Bakery. Immediate public health hazard.,Golden Bakery,High
+adulteration,Salt packet from QuickBite Cafe has minor caking and small lumps due to humidity.,QuickBite Cafe,Low
+mislabeling,Manufacture date stamped on packet is printed in future date at City Supermarket. Deceptive stamping.,City Supermarket,Medium
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from Maharashtra Mart.,Maharashtra Mart,Medium
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at Highway Treat Dhaba.,Highway Treat Dhaba,Low
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Golden Bakery.,Golden Bakery,High
+expired_product,Bread packet purchased from City Supermarket was past its best before date by 4 days with green fungal spots beginning to appear.,City Supermarket,Medium
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Daily Fresh Bakers.,Daily Fresh Bakers,High
+adulteration,The tea leaves from Spice Junction taste weak and diluted compared to normal brand flavor.,Spice Junction,Low
+adulteration,Milk purchased from Urban Grocery turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Urban Grocery,High
+pest_contamination,A small gnat flew around dining table light at Highway Treat Dhaba bistro.,Highway Treat Dhaba,Low
+expired_product,Best before date on dry pasta from Maharashtra Mart is barely a week away.,Maharashtra Mart,Low
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from Ganesh Cold Drinks.,Ganesh Cold Drinks,Medium
+expired_product,"Product expiry date on can from QuickBite Cafe expires tomorrow, felt it was placed too close to expiry.",QuickBite Cafe,Low
+adulteration,Milk purchased from Highway Treat Dhaba turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Highway Treat Dhaba,High
+other,Plastic wrapper melted into grilled sandwich served at Royal Sweets & Dairy cafeteria counter.,Royal Sweets & Dairy,Medium
+pest_contamination,Dead rat carcass discovered floating inside sambar vessel in kitchen of Pooja Dairy Products. Extremely hazardous bio-risk.,Pooja Dairy Products,High
+unhygienic_premises,Food handlers at Daily Fresh Bakers not wearing aprons or caps. Smoking near food serving counter.,Daily Fresh Bakers,Medium
+pest_contamination,Severe rodent infestation with rodent feces all over food prep counters and raw meat cuts at Sai Sagar Fast Food.,Sai Sagar Fast Food,High
+unhygienic_premises,Restaurant Ganesh Cold Drinks using contaminated toilet water tank for drinking water and cooking broth.,Ganesh Cold Drinks,High
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from Maharashtra Mart.,Maharashtra Mart,Medium
+unhygienic_premises,Utensils washed in soapy lukewarm water without clean running water rinse at Highway Treat Dhaba fast food stall.,Highway Treat Dhaba,Medium
+adulteration,The tea leaves from Shree Krishna Canteen taste weak and diluted compared to normal brand flavor.,Shree Krishna Canteen,Low
+adulteration,Ghee sold at Spice Junction seems adulterated with excessive vegetable vanaspati wax. Lacks authentic aroma and curdles weirdly.,Spice Junction,Medium
+other,Paper cup had a minor fold on the rim when coffee was poured at Maharashtra Mart kiosk.,Maharashtra Mart,Low
+unhygienic_premises,Restaurant Royal Sweets & Dairy using contaminated toilet water tank for drinking water and cooking broth.,Royal Sweets & Dairy,High
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Maharashtra Mart.,Maharashtra Mart,High
+other,Industrial machine grease and metal shaving contamination in cooked dal at Maharashtra Mart. Multiple patrons fell ill.,Maharashtra Mart,High
+other,Paper cup had a minor fold on the rim when coffee was poured at Ganesh Cold Drinks kiosk.,Ganesh Cold Drinks,Low
+other,Industrial machine grease and metal shaving contamination in cooked dal at Daily Fresh Bakers. Multiple patrons fell ill.,Daily Fresh Bakers,High
+adulteration,Salt packet from Pooja Dairy Products has minor caking and small lumps due to humidity.,Pooja Dairy Products,Low
+mislabeling,Net weight listed as 500g on packet from QuickBite Cafe but weighed barely 380g when checked on scale.,QuickBite Cafe,Medium
+adulteration,Ghee sold at QuickBite Cafe seems adulterated with excessive vegetable vanaspati wax. Lacks authentic aroma and curdles weirdly.,QuickBite Cafe,Medium
+pest_contamination,Live maggots crawling in mutton curry served at Shree Krishna Canteen. 3 patrons fell critically ill.,Shree Krishna Canteen,High
+expired_product,Consuming expired infant baby formula from Ganesh Cold Drinks resulted in severe diarrhea and ICU admission of baby.,Ganesh Cold Drinks,High
+pest_contamination,Single fly noticed near the entrance door of Pooja Dairy Products bakery.,Pooja Dairy Products,Low
+mislabeling,Missing nutritional information and mandatory FSSAI license number on packaged snacks from Annapurna Hotel.,Annapurna Hotel,Medium
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Maharashtra Mart.,Maharashtra Mart,Low
+pest_contamination,Dead mouse found in soft drink bottle purchased sealed from Golden Bakery. Immediate public health hazard.,Golden Bakery,High
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from Maharashtra Mart.,Maharashtra Mart,Medium
+mislabeling,Manufacture date stamped on packet is printed in future date at Ganesh Cold Drinks. Deceptive stamping.,Ganesh Cold Drinks,Medium
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at Daily Fresh Bakers restaurant.,Daily Fresh Bakers,Low
+unhygienic_premises,Table was not wiped promptly after previous customer left at Royal Sweets & Dairy.,Royal Sweets & Dairy,Low
+expired_product,Bread packet purchased from Ganesh Cold Drinks was past its best before date by 4 days with green fungal spots beginning to appear.,Ganesh Cold Drinks,Medium
+expired_product,"Expired tinned fish caused botulism symptoms, blurred vision, and emergency hospitalization after eating at Golden Bakery.",Golden Bakery,High
+unhygienic_premises,Dust accumulated on window sills of dining room at Spice Junction cafe.,Spice Junction,Low
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at Shree Krishna Canteen.,Shree Krishna Canteen,Low
+expired_product,Dairy products expired 4 weeks ago sold at Ganesh Cold Drinks. Severe food poisoning outbreak affecting 12 hostel students.,Ganesh Cold Drinks,High
+adulteration,Mineral water bottles at Golden Bakery contaminated with chemical solvent odor. Caused immediate vomiting and nausea.,Golden Bakery,High
+adulteration,Chili powder from Royal Sweets & Dairy leaves excessive brick-colored sedimentation in water. Likely adulterated with flour powder.,Royal Sweets & Dairy,Medium
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at Daily Fresh Bakers bakery.,Daily Fresh Bakers,High
+expired_product,Yogurt cup bought from Annapurna Hotel was 6 days past expiry. Sour smell and slight separation of whey.,Annapurna Hotel,Medium
+other,Paper cup had a minor fold on the rim when coffee was poured at Spice Junction kiosk.,Spice Junction,Low
+expired_product,Meat packets expired 3 months ago repackaged with fake expiry stickers at QuickBite Cafe. Meat was black and toxic.,QuickBite Cafe,High
+unhygienic_premises,Utensils washed in soapy lukewarm water without clean running water rinse at Spice Junction fast food stall.,Spice Junction,Medium
+adulteration,Honey bought from Urban Grocery crystallized completely into thick sugar syrup within three days.,Urban Grocery,Medium
+adulteration,Spices sold at Highway Treat Dhaba mixed with lead chromate and toxic dyes. Severe chemical toxicity reported.,Highway Treat Dhaba,High
+pest_contamination,Two dead flies found in soup bowl served at Highway Treat Dhaba. Staff brushed it off dismissively.,Highway Treat Dhaba,Medium
+adulteration,Mineral water bottles at Golden Bakery contaminated with chemical solvent odor. Caused immediate vomiting and nausea.,Golden Bakery,High
+other,Paper cup had a minor fold on the rim when coffee was poured at Spice Junction kiosk.,Spice Junction,Low
+unhygienic_premises,Food handlers at Shree Krishna Canteen not wearing aprons or caps. Smoking near food serving counter.,Shree Krishna Canteen,Medium
+pest_contamination,A fly was trapped inside the sealed packaged bread packet from New Star Chinese.,New Star Chinese,Medium
+pest_contamination,Weevils and small grain beetles seen inside rice and pulse jars displayed at Urban Grocery store.,Urban Grocery,Medium
+unhygienic_premises,Dust accumulated on window sills of dining room at QuickBite Cafe cafe.,QuickBite Cafe,Low
+pest_contamination,A small gnat flew around dining table light at Daily Fresh Bakers bistro.,Daily Fresh Bakers,Low
+other,Shattered glass fragments found baked inside bread loaf from Pooja Dairy Products; customer suffered internal mouth and throat cuts.,Pooja Dairy Products,High
+other,Food was served colder than expected at Ganesh Cold Drinks. Staff took long to replace it.,Ganesh Cold Drinks,Low
+pest_contamination,Live maggots crawling in mutton curry served at Pooja Dairy Products. 3 patrons fell critically ill.,Pooja Dairy Products,High
+expired_product,Consuming expired infant baby formula from Maharashtra Mart resulted in severe diarrhea and ICU admission of baby.,Maharashtra Mart,High
+unhygienic_premises,Flies swarming over open sauce bottles and uncovered chutney bowls on Sai Sagar Fast Food tables.,Sai Sagar Fast Food,Medium
+expired_product,Dairy products expired 4 weeks ago sold at New Star Chinese. Severe food poisoning outbreak affecting 12 hostel students.,New Star Chinese,High
+expired_product,Dairy products expired 4 weeks ago sold at Golden Bakery. Severe food poisoning outbreak affecting 12 hostel students.,Golden Bakery,High
+other,Paper cup had a minor fold on the rim when coffee was poured at Urban Grocery kiosk.,Urban Grocery,Low
+unhygienic_premises,Kitchen floor at New Star Chinese was muddy and greasy with uncleaned food spills and overflowing dustbins.,New Star Chinese,Medium
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from Highway Treat Dhaba.,Highway Treat Dhaba,Medium
+adulteration,Paneer and butter adulterated with industrial starch and urea at QuickBite Cafe. Multiple customers rushed to hospital with poisoning.,QuickBite Cafe,High
+pest_contamination,Noticed small ants and several fruit flies hovering over open sweets tray at Urban Grocery counter.,Urban Grocery,Medium
+adulteration,Ghee sold at Pooja Dairy Products seems adulterated with excessive vegetable vanaspati wax. Lacks authentic aroma and curdles weirdly.,Pooja Dairy Products,Medium
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Royal Sweets & Dairy.,Royal Sweets & Dairy,Low
+expired_product,Best before date on dry pasta from Shree Krishna Canteen is barely a week away.,Shree Krishna Canteen,Low
+mislabeling,Allergen omission: Product from Sai Sagar Fast Food labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,Sai Sagar Fast Food,High
+mislabeling,Packaged juice claims '100% real fruit juice' but ingredients list shows only 10% fruit pulp and added sugar at Golden Bakery.,Golden Bakery,Medium
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from Royal Sweets & Dairy.,Royal Sweets & Dairy,Medium
+unhygienic_premises,Stagnant drainage overflow inside kitchen area surrounded by raw poultry and exposed salads at Sai Sagar Fast Food.,Sai Sagar Fast Food,High
+expired_product,"Product expiry date on can from New Star Chinese expires tomorrow, felt it was placed too close to expiry.",New Star Chinese,Low
+adulteration,Loose mustard oil from Shree Krishna Canteen has unusually pungent artificial color and pungent burning smell when heated.,Shree Krishna Canteen,Medium
+expired_product,Dairy products expired 4 weeks ago sold at Daily Fresh Bakers. Severe food poisoning outbreak affecting 12 hostel students.,Daily Fresh Bakers,High
+pest_contamination,A small gnat flew around dining table light at New Star Chinese bistro.,New Star Chinese,Low
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Shree Krishna Canteen.,Shree Krishna Canteen,Low
+mislabeling,Missing nutritional information and mandatory FSSAI license number on packaged snacks from QuickBite Cafe.,QuickBite Cafe,Medium
+other,Paper cup had a minor fold on the rim when coffee was poured at Daily Fresh Bakers kiosk.,Daily Fresh Bakers,Low
+mislabeling,"Gluten-free flour from Shree Krishna Canteen heavily contaminated with wheat flour, causing acute emergency in celiac patient.",Shree Krishna Canteen,High
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at Pooja Dairy Products bakery.,Pooja Dairy Products,High
+pest_contamination,Noticed small ants and several fruit flies hovering over open sweets tray at Spice Junction counter.,Spice Junction,Medium
+adulteration,Spices sold at New Star Chinese mixed with lead chromate and toxic dyes. Severe chemical toxicity reported.,New Star Chinese,High
+adulteration,Paneer and butter adulterated with industrial starch and urea at New Star Chinese. Multiple customers rushed to hospital with poisoning.,New Star Chinese,High
+mislabeling,"Gluten-free flour from Ganesh Cold Drinks heavily contaminated with wheat flour, causing acute emergency in celiac patient.",Ganesh Cold Drinks,High
+pest_contamination,Noticed small ants and several fruit flies hovering over open sweets tray at Maharashtra Mart counter.,Maharashtra Mart,Medium
+pest_contamination,Dead rat carcass discovered floating inside sambar vessel in kitchen of Urban Grocery. Extremely hazardous bio-risk.,Urban Grocery,High
+other,Paper carry bag tore easily when carrying packaged grocery items from Royal Sweets & Dairy.,Royal Sweets & Dairy,Low
+unhygienic_premises,Utensils washed in soapy lukewarm water without clean running water rinse at Highway Treat Dhaba fast food stall.,Highway Treat Dhaba,Medium
+mislabeling,Packaged juice claims '100% real fruit juice' but ingredients list shows only 10% fruit pulp and added sugar at Highway Treat Dhaba.,Highway Treat Dhaba,Medium
+unhygienic_premises,Dust accumulated on window sills of dining room at Annapurna Hotel cafe.,Annapurna Hotel,Low
+mislabeling,Net weight listed as 500g on packet from City Supermarket but weighed barely 380g when checked on scale.,City Supermarket,Medium
+expired_product,Dairy products expired 4 weeks ago sold at Golden Bakery. Severe food poisoning outbreak affecting 12 hostel students.,Golden Bakery,High
+unhygienic_premises,Utensils washed in soapy lukewarm water without clean running water rinse at New Star Chinese fast food stall.,New Star Chinese,Medium
+pest_contamination,Single fly noticed near the entrance door of Daily Fresh Bakers bakery.,Daily Fresh Bakers,Low
+adulteration,Paneer and butter adulterated with industrial starch and urea at Annapurna Hotel. Multiple customers rushed to hospital with poisoning.,Annapurna Hotel,High
+other,Food was served colder than expected at City Supermarket. Staff took long to replace it.,City Supermarket,Low
+other,Food served at Highway Treat Dhaba was lukewarm and had turned sour by evening. Likely kept unrefrigerated for hours.,Highway Treat Dhaba,Medium
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Spice Junction.,Spice Junction,Low
+mislabeling,Net weight listed as 500g on packet from Golden Bakery but weighed barely 380g when checked on scale.,Golden Bakery,Medium
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Annapurna Hotel.,Annapurna Hotel,Low
+other,Shattered glass fragments found baked inside bread loaf from Royal Sweets & Dairy; customer suffered internal mouth and throat cuts.,Royal Sweets & Dairy,High
+adulteration,Ghee sold at Sai Sagar Fast Food seems adulterated with excessive vegetable vanaspati wax. Lacks authentic aroma and curdles weirdly.,Sai Sagar Fast Food,Medium
+expired_product,"Product expiry date on can from Maharashtra Mart expires tomorrow, felt it was placed too close to expiry.",Maharashtra Mart,Low
+adulteration,Loose mustard oil from Urban Grocery has unusually pungent artificial color and pungent burning smell when heated.,Urban Grocery,Medium
+mislabeling,"Gluten-free flour from Spice Junction heavily contaminated with wheat flour, causing acute emergency in celiac patient.",Spice Junction,High
+unhygienic_premises,Food handlers at Daily Fresh Bakers not wearing aprons or caps. Smoking near food serving counter.,Daily Fresh Bakers,Medium
+mislabeling,Missing nutritional information and mandatory FSSAI license number on packaged snacks from Annapurna Hotel.,Annapurna Hotel,Medium
+adulteration,Spices sold at Daily Fresh Bakers mixed with lead chromate and toxic dyes. Severe chemical toxicity reported.,Daily Fresh Bakers,High
+other,Shattered glass fragments found baked inside bread loaf from Highway Treat Dhaba; customer suffered internal mouth and throat cuts.,Highway Treat Dhaba,High
+pest_contamination,Saw a single ant crawling on table napkin at Highway Treat Dhaba outdoor dining area.,Highway Treat Dhaba,Low
+adulteration,Chili powder from New Star Chinese leaves excessive brick-colored sedimentation in water. Likely adulterated with flour powder.,New Star Chinese,Medium
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at City Supermarket bakery.,City Supermarket,High
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Royal Sweets & Dairy.,Royal Sweets & Dairy,Low
+expired_product,Yogurt cup bought from City Supermarket was 6 days past expiry. Sour smell and slight separation of whey.,City Supermarket,Medium
+pest_contamination,Single fly noticed near the entrance door of Royal Sweets & Dairy bakery.,Royal Sweets & Dairy,Low
+adulteration,Loose mustard oil from Urban Grocery has unusually pungent artificial color and pungent burning smell when heated.,Urban Grocery,Medium
+pest_contamination,Fried snack from New Star Chinese had deep-fried lizard inside. Customer suffered severe vomiting and shock.,New Star Chinese,High
+other,Shattered glass fragments found baked inside bread loaf from Royal Sweets & Dairy; customer suffered internal mouth and throat cuts.,Royal Sweets & Dairy,High
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at New Star Chinese.,New Star Chinese,High
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at Daily Fresh Bakers bakery.,Daily Fresh Bakers,High
+pest_contamination,Single fly noticed near the entrance door of Highway Treat Dhaba bakery.,Highway Treat Dhaba,Low
+unhygienic_premises,Kitchen floor at Golden Bakery was muddy and greasy with uncleaned food spills and overflowing dustbins.,Golden Bakery,Medium
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Urban Grocery.,Urban Grocery,Low
+other,Plastic wrapper melted into grilled sandwich served at Urban Grocery cafeteria counter.,Urban Grocery,Medium
+adulteration,Salt packet from City Supermarket has minor caking and small lumps due to humidity.,City Supermarket,Low
+pest_contamination,Dead rat carcass discovered floating inside sambar vessel in kitchen of Pooja Dairy Products. Extremely hazardous bio-risk.,Pooja Dairy Products,High
+expired_product,Meat packets expired 3 months ago repackaged with fake expiry stickers at Pooja Dairy Products. Meat was black and toxic.,Pooja Dairy Products,High
+pest_contamination,Weevils and small grain beetles seen inside rice and pulse jars displayed at City Supermarket store.,City Supermarket,Medium
+pest_contamination,Severe rodent infestation with rodent feces all over food prep counters and raw meat cuts at Sai Sagar Fast Food.,Sai Sagar Fast Food,High
+other,Shattered glass fragments found baked inside bread loaf from Daily Fresh Bakers; customer suffered internal mouth and throat cuts.,Daily Fresh Bakers,High
+expired_product,Dairy products expired 4 weeks ago sold at Golden Bakery. Severe food poisoning outbreak affecting 12 hostel students.,Golden Bakery,High
+adulteration,Milk purchased from Urban Grocery turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Urban Grocery,High
+mislabeling,Small typo in ingredient list spelling on foreign imported biscuit pack from Highway Treat Dhaba.,Highway Treat Dhaba,Low
+adulteration,Sweet shop Maharashtra Mart using non-edible silver foil (vark) containing high traces of heavy metals.,Maharashtra Mart,High
+pest_contamination,Severe rodent infestation with rodent feces all over food prep counters and raw meat cuts at Royal Sweets & Dairy.,Royal Sweets & Dairy,High
+expired_product,"Product expiry date on can from Shree Krishna Canteen expires tomorrow, felt it was placed too close to expiry.",Shree Krishna Canteen,Low
+unhygienic_premises,Dust accumulated on window sills of dining room at New Star Chinese cafe.,New Star Chinese,Low
+adulteration,Paneer and butter adulterated with industrial starch and urea at Royal Sweets & Dairy. Multiple customers rushed to hospital with poisoning.,Royal Sweets & Dairy,High
+mislabeling,Manufacture date stamped on packet is printed in future date at Shree Krishna Canteen. Deceptive stamping.,Shree Krishna Canteen,Medium
+unhygienic_premises,Stagnant drainage overflow inside kitchen area surrounded by raw poultry and exposed salads at Shree Krishna Canteen.,Shree Krishna Canteen,High
+mislabeling,Missing nutritional information and mandatory FSSAI license number on packaged snacks from Urban Grocery.,Urban Grocery,Medium
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Urban Grocery.,Urban Grocery,High
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at Urban Grocery.,Urban Grocery,Low
+unhygienic_premises,Utensils washed in soapy lukewarm water without clean running water rinse at Spice Junction fast food stall.,Spice Junction,Medium
+adulteration,Ghee sold at Maharashtra Mart seems adulterated with excessive vegetable vanaspati wax. Lacks authentic aroma and curdles weirdly.,Maharashtra Mart,Medium
+adulteration,Ghee sold at New Star Chinese seems adulterated with excessive vegetable vanaspati wax. Lacks authentic aroma and curdles weirdly.,New Star Chinese,Medium
+mislabeling,Allergen omission: Product from Annapurna Hotel labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,Annapurna Hotel,High
+expired_product,Packaged fruit juice expired last week was still on front shelves of Pooja Dairy Products supermarket.,Pooja Dairy Products,Medium
+pest_contamination,Dead rat carcass discovered floating inside sambar vessel in kitchen of Spice Junction. Extremely hazardous bio-risk.,Spice Junction,High
+pest_contamination,Weevils and small grain beetles seen inside rice and pulse jars displayed at Royal Sweets & Dairy store.,Royal Sweets & Dairy,Medium
+pest_contamination,Saw a single ant crawling on table napkin at Golden Bakery outdoor dining area.,Golden Bakery,Low
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Shree Krishna Canteen.,Shree Krishna Canteen,Low
+unhygienic_premises,Table was not wiped promptly after previous customer left at Daily Fresh Bakers.,Daily Fresh Bakers,Low
+pest_contamination,Noticed small ants and several fruit flies hovering over open sweets tray at Spice Junction counter.,Spice Junction,Medium
+unhygienic_premises,Kitchen floor at City Supermarket was muddy and greasy with uncleaned food spills and overflowing dustbins.,City Supermarket,Medium
+unhygienic_premises,Dust accumulated on window sills of dining room at Highway Treat Dhaba cafe.,Highway Treat Dhaba,Low
+pest_contamination,Dead rat carcass discovered floating inside sambar vessel in kitchen of Urban Grocery. Extremely hazardous bio-risk.,Urban Grocery,High
+unhygienic_premises,Kitchen floor at Urban Grocery was muddy and greasy with uncleaned food spills and overflowing dustbins.,Urban Grocery,Medium
+adulteration,Found toxic chemical powder mixed in cooking oil at Daily Fresh Bakers. Customers complained of burning throat and intense abdominal spasms.,Daily Fresh Bakers,High
+pest_contamination,Two dead flies found in soup bowl served at Daily Fresh Bakers. Staff brushed it off dismissively.,Daily Fresh Bakers,Medium
+other,Paper carry bag tore easily when carrying packaged grocery items from Ganesh Cold Drinks.,Ganesh Cold Drinks,Low
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at Urban Grocery.,Urban Grocery,Low
+mislabeling,Packaged juice claims '100% real fruit juice' but ingredients list shows only 10% fruit pulp and added sugar at Urban Grocery.,Urban Grocery,Medium
+pest_contamination,Single fly noticed near the entrance door of Ganesh Cold Drinks bakery.,Ganesh Cold Drinks,Low
+unhygienic_premises,Flies swarming over open sauce bottles and uncovered chutney bowls on Shree Krishna Canteen tables.,Shree Krishna Canteen,Medium
+unhygienic_premises,Kitchen floor at Spice Junction was muddy and greasy with uncleaned food spills and overflowing dustbins.,Spice Junction,Medium
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at Annapurna Hotel restaurant.,Annapurna Hotel,Low
+mislabeling,Price sticker overlapped the manufacturing month on candy box at City Supermarket.,City Supermarket,Low
+unhygienic_premises,Raw sewage pipe leaking directly over uncovered food prep area and cooking cauldrons at Annapurna Hotel.,Annapurna Hotel,High
+unhygienic_premises,Server at Pooja Dairy Products did not wear hand gloves while handing out paper tissue and spoon.,Pooja Dairy Products,Low
+expired_product,Best before date on dry pasta from Royal Sweets & Dairy is barely a week away.,Royal Sweets & Dairy,Low
+unhygienic_premises,Food handlers at Pooja Dairy Products not wearing aprons or caps. Smoking near food serving counter.,Pooja Dairy Products,Medium
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Royal Sweets & Dairy.,Royal Sweets & Dairy,Low
+adulteration,Spices sold at Shree Krishna Canteen mixed with lead chromate and toxic dyes. Severe chemical toxicity reported.,Shree Krishna Canteen,High
+adulteration,The tea leaves from Pooja Dairy Products taste weak and diluted compared to normal brand flavor.,Pooja Dairy Products,Low
+adulteration,Paneer and butter adulterated with industrial starch and urea at Ganesh Cold Drinks. Multiple customers rushed to hospital with poisoning.,Ganesh Cold Drinks,High
+unhygienic_premises,Flies swarming over open sauce bottles and uncovered chutney bowls on Daily Fresh Bakers tables.,Daily Fresh Bakers,Medium
+mislabeling,Packaged juice claims '100% real fruit juice' but ingredients list shows only 10% fruit pulp and added sugar at Highway Treat Dhaba.,Highway Treat Dhaba,Medium
+pest_contamination,Two dead flies found in soup bowl served at Daily Fresh Bakers. Staff brushed it off dismissively.,Daily Fresh Bakers,Medium
+unhygienic_premises,Food handlers at Spice Junction not wearing aprons or caps. Smoking near food serving counter.,Spice Junction,Medium
+other,Industrial machine grease and metal shaving contamination in cooked dal at New Star Chinese. Multiple patrons fell ill.,New Star Chinese,High
+unhygienic_premises,Food handlers at Sai Sagar Fast Food not wearing aprons or caps. Smoking near food serving counter.,Sai Sagar Fast Food,Medium
+unhygienic_premises,Server at Urban Grocery did not wear hand gloves while handing out paper tissue and spoon.,Urban Grocery,Low
+pest_contamination,Live maggots crawling in mutton curry served at Golden Bakery. 3 patrons fell critically ill.,Golden Bakery,High
+mislabeling,"Gluten-free flour from Spice Junction heavily contaminated with wheat flour, causing acute emergency in celiac patient.",Spice Junction,High
+adulteration,The tea leaves from Urban Grocery taste weak and diluted compared to normal brand flavor.,Urban Grocery,Low
+unhygienic_premises,Cooks with open infected skin lesions handling cooked food without gloves or sanitization at Annapurna Hotel.,Annapurna Hotel,High
+expired_product,Meat packets expired 3 months ago repackaged with fake expiry stickers at Golden Bakery. Meat was black and toxic.,Golden Bakery,High
+other,Paper cup had a minor fold on the rim when coffee was poured at Pooja Dairy Products kiosk.,Pooja Dairy Products,Low
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Shree Krishna Canteen.,Shree Krishna Canteen,Low
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at New Star Chinese.,New Star Chinese,Low
+mislabeling,Allergen omission: Product from Maharashtra Mart labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,Maharashtra Mart,High
+expired_product,Yogurt cup bought from Golden Bakery was 6 days past expiry. Sour smell and slight separation of whey.,Golden Bakery,Medium
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Royal Sweets & Dairy.,Royal Sweets & Dairy,Low
+pest_contamination,Dead mouse found in soft drink bottle purchased sealed from Ganesh Cold Drinks. Immediate public health hazard.,Ganesh Cold Drinks,High
+mislabeling,"Gluten-free flour from Golden Bakery heavily contaminated with wheat flour, causing acute emergency in celiac patient.",Golden Bakery,High
+expired_product,"Product expiry date on can from Maharashtra Mart expires tomorrow, felt it was placed too close to expiry.",Maharashtra Mart,Low
+pest_contamination,Live maggots crawling in mutton curry served at Ganesh Cold Drinks. 3 patrons fell critically ill.,Ganesh Cold Drinks,High
+mislabeling,Missing nutritional information and mandatory FSSAI license number on packaged snacks from Daily Fresh Bakers.,Daily Fresh Bakers,Medium
+mislabeling,Packaged juice claims '100% real fruit juice' but ingredients list shows only 10% fruit pulp and added sugar at Ganesh Cold Drinks.,Ganesh Cold Drinks,Medium
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Golden Bakery.,Golden Bakery,Low
+expired_product,Yogurt cup bought from Golden Bakery was 6 days past expiry. Sour smell and slight separation of whey.,Golden Bakery,Medium
+pest_contamination,Live maggots crawling in mutton curry served at Annapurna Hotel. 3 patrons fell critically ill.,Annapurna Hotel,High
+other,Paper carry bag tore easily when carrying packaged grocery items from Sai Sagar Fast Food.,Sai Sagar Fast Food,Low
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from Golden Bakery.,Golden Bakery,Medium
+adulteration,Salt packet from Annapurna Hotel has minor caking and small lumps due to humidity.,Annapurna Hotel,Low
+other,Food served at Ganesh Cold Drinks was lukewarm and had turned sour by evening. Likely kept unrefrigerated for hours.,Ganesh Cold Drinks,Medium
+expired_product,Dairy products expired 4 weeks ago sold at City Supermarket. Severe food poisoning outbreak affecting 12 hostel students.,City Supermarket,High
+unhygienic_premises,Utensils washed in soapy lukewarm water without clean running water rinse at Shree Krishna Canteen fast food stall.,Shree Krishna Canteen,Medium
+mislabeling,Batch code printing is slightly smudged and difficult to read on candy pouch from Highway Treat Dhaba.,Highway Treat Dhaba,Low
+adulteration,Chili powder from Golden Bakery leaves excessive brick-colored sedimentation in water. Likely adulterated with flour powder.,Golden Bakery,Medium
+pest_contamination,Weevils and small grain beetles seen inside rice and pulse jars displayed at Annapurna Hotel store.,Annapurna Hotel,Medium
+unhygienic_premises,Food handlers at Golden Bakery not wearing aprons or caps. Smoking near food serving counter.,Golden Bakery,Medium
+unhygienic_premises,Server at Royal Sweets & Dairy did not wear hand gloves while handing out paper tissue and spoon.,Royal Sweets & Dairy,Low
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at Highway Treat Dhaba restaurant.,Highway Treat Dhaba,Low
+expired_product,Meat packets expired 3 months ago repackaged with fake expiry stickers at Golden Bakery. Meat was black and toxic.,Golden Bakery,High
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Maharashtra Mart.,Maharashtra Mart,Low
+mislabeling,Manufacture date stamped on packet is printed in future date at Pooja Dairy Products. Deceptive stamping.,Pooja Dairy Products,Medium
+expired_product,Bread packet purchased from QuickBite Cafe was past its best before date by 4 days with green fungal spots beginning to appear.,QuickBite Cafe,Medium
+pest_contamination,Flock of live cockroaches and maggot infestation inside flour storage bins at Golden Bakery bakery.,Golden Bakery,High
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Maharashtra Mart.,Maharashtra Mart,Low
+adulteration,Salt packet from Maharashtra Mart has minor caking and small lumps due to humidity.,Maharashtra Mart,Low
+unhygienic_premises,Kitchen floor at Shree Krishna Canteen was muddy and greasy with uncleaned food spills and overflowing dustbins.,Shree Krishna Canteen,Medium
+adulteration,The tea leaves from Golden Bakery taste weak and diluted compared to normal brand flavor.,Golden Bakery,Low
+unhygienic_premises,Utensils washed in soapy lukewarm water without clean running water rinse at QuickBite Cafe fast food stall.,QuickBite Cafe,Medium
+other,Shattered glass fragments found baked inside bread loaf from City Supermarket; customer suffered internal mouth and throat cuts.,City Supermarket,High
+adulteration,Spices sold at Urban Grocery mixed with lead chromate and toxic dyes. Severe chemical toxicity reported.,Urban Grocery,High
+mislabeling,Price sticker overlapped the manufacturing month on candy box at Royal Sweets & Dairy.,Royal Sweets & Dairy,Low
+adulteration,Milk purchased from City Supermarket turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,City Supermarket,High
+expired_product,Packaged fruit juice expired last week was still on front shelves of Maharashtra Mart supermarket.,Maharashtra Mart,Medium
+other,Shattered glass fragments found baked inside bread loaf from Pooja Dairy Products; customer suffered internal mouth and throat cuts.,Pooja Dairy Products,High
+mislabeling,Small typo in ingredient list spelling on foreign imported biscuit pack from QuickBite Cafe.,QuickBite Cafe,Low
+unhygienic_premises,Utensils washed in soapy lukewarm water without clean running water rinse at City Supermarket fast food stall.,City Supermarket,Medium
+adulteration,The tea leaves from Royal Sweets & Dairy taste weak and diluted compared to normal brand flavor.,Royal Sweets & Dairy,Low
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Maharashtra Mart.,Maharashtra Mart,Low
+expired_product,Best before date on dry pasta from New Star Chinese is barely a week away.,New Star Chinese,Low
+adulteration,Chili powder from New Star Chinese leaves excessive brick-colored sedimentation in water. Likely adulterated with flour powder.,New Star Chinese,Medium
+pest_contamination,Saw a single ant crawling on table napkin at Ganesh Cold Drinks outdoor dining area.,Ganesh Cold Drinks,Low
+expired_product,Packaged fruit juice expired last week was still on front shelves of Urban Grocery supermarket.,Urban Grocery,Medium
+unhygienic_premises,Dust accumulated on window sills of dining room at Maharashtra Mart cafe.,Maharashtra Mart,Low
+other,Shattered glass fragments found baked inside bread loaf from Sai Sagar Fast Food; customer suffered internal mouth and throat cuts.,Sai Sagar Fast Food,High
+adulteration,Mineral water bottles at Annapurna Hotel contaminated with chemical solvent odor. Caused immediate vomiting and nausea.,Annapurna Hotel,High
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at QuickBite Cafe restaurant.,QuickBite Cafe,Low
+adulteration,Spices sold at Urban Grocery mixed with lead chromate and toxic dyes. Severe chemical toxicity reported.,Urban Grocery,High
+adulteration,Ghee sold at Spice Junction seems adulterated with excessive vegetable vanaspati wax. Lacks authentic aroma and curdles weirdly.,Spice Junction,Medium
+expired_product,Meat packets expired 3 months ago repackaged with fake expiry stickers at Annapurna Hotel. Meat was black and toxic.,Annapurna Hotel,High
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at Maharashtra Mart.,Maharashtra Mart,Low
+mislabeling,Small typo in ingredient list spelling on foreign imported biscuit pack from Maharashtra Mart.,Maharashtra Mart,Low
+mislabeling,Infant cereal from City Supermarket had false zero-sugar claims while testing positive for heavy sugar and chemical preservative.,City Supermarket,High
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Urban Grocery.,Urban Grocery,Low
+pest_contamination,Noticed small ants and several fruit flies hovering over open sweets tray at Golden Bakery counter.,Golden Bakery,Medium
+adulteration,Paneer and butter adulterated with industrial starch and urea at Golden Bakery. Multiple customers rushed to hospital with poisoning.,Golden Bakery,High
+expired_product,Bread packet purchased from Sai Sagar Fast Food was past its best before date by 4 days with green fungal spots beginning to appear.,Sai Sagar Fast Food,Medium
+expired_product,"Expired tinned fish caused botulism symptoms, blurred vision, and emergency hospitalization after eating at City Supermarket.",City Supermarket,High
+unhygienic_premises,Stagnant drainage overflow inside kitchen area surrounded by raw poultry and exposed salads at Ganesh Cold Drinks.,Ganesh Cold Drinks,High
+expired_product,Best before date on dry pasta from QuickBite Cafe is barely a week away.,QuickBite Cafe,Low
+other,Food was served colder than expected at Spice Junction. Staff took long to replace it.,Spice Junction,Low
+expired_product,Bread packet purchased from Annapurna Hotel was past its best before date by 4 days with green fungal spots beginning to appear.,Annapurna Hotel,Medium
+pest_contamination,Fried snack from Royal Sweets & Dairy had deep-fried lizard inside. Customer suffered severe vomiting and shock.,Royal Sweets & Dairy,High
+unhygienic_premises,Minor water splash marks on restroom mirror and wet floor near sink at Shree Krishna Canteen.,Shree Krishna Canteen,Low
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from Daily Fresh Bakers.,Daily Fresh Bakers,Medium
+expired_product,Biscuits packet was 2 months expired. Taste was rancid and stale when opened from Pooja Dairy Products.,Pooja Dairy Products,Medium
+pest_contamination,Fried snack from Annapurna Hotel had deep-fried lizard inside. Customer suffered severe vomiting and shock.,Annapurna Hotel,High
+mislabeling,FSSAI logo printed slightly faint on plastic outer wrap of wafers at QuickBite Cafe.,QuickBite Cafe,Low
+unhygienic_premises,Handwash dispenser near customer washbasin was empty at Sai Sagar Fast Food restaurant.,Sai Sagar Fast Food,Low
+other,Food served at Maharashtra Mart was lukewarm and had turned sour by evening. Likely kept unrefrigerated for hours.,Maharashtra Mart,Medium
+unhygienic_premises,Server at Daily Fresh Bakers did not wear hand gloves while handing out paper tissue and spoon.,Daily Fresh Bakers,Low
+adulteration,Milk purchased from Highway Treat Dhaba turned out to be synthetic detergent milk. Child hospitalized with acute toxic poisoning.,Highway Treat Dhaba,High
+mislabeling,Allergen omission: Product from Urban Grocery labeled 100% nut-free contained peanut paste; customer suffered severe anaphylactic shock.,Urban Grocery,High
+adulteration,Salt packet from Daily Fresh Bakers has minor caking and small lumps due to humidity.,Daily Fresh Bakers,Low

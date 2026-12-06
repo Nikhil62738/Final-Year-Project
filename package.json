@@ -8,7 +8,11 @@
     "server": "npm run dev --prefix server",
     "client": "npm run dev --prefix client",
     "install:all": "npm install --prefix server && npm install --prefix client",
-    "seed": "npm run seed --prefix server"
+    "seed": "npm run seed --prefix server",
+    "ml:train": "python ml-service/train.py",
+    "ml:start": "python ml-service/main.py",
+    "ml:test": "python ml-service/tests/test_ml_service.py",
+    "test": "npm test --prefix server && python ml-service/tests/test_ml_service.py"
   },
   "devDependencies": {
     "concurrently": "^9.0.1"

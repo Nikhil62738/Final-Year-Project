@@ -1,0 +1,68 @@
+{
+  "model_type": "Random Forest Classifier",
+  "n_estimators": 100,
+  "classes": [
+    "High",
+    "Low",
+    "Medium"
+  ],
+  "trained_at": "2026-10-16T11:21:31.976071Z",
+  "dataset_info": {
+    "total_samples": 600,
+    "train_samples": 480,
+    "test_samples": 120,
+    "dataset_type": "Synthetic calibrated to FDA severity standards",
+    "limitation_note": "Trained on synthetic complaint data calibrated to food safety risk guidelines. Advisory operational triaging tool; does not claim clinical or epidemiological accuracy."
+  },
+  "evaluation_metrics": {
+    "accuracy": 0.9833,
+    "macro_f1": 0.9833,
+    "macro_precision": 0.9841,
+    "macro_recall": 0.9833,
+    "weighted_f1": 0.9833,
+    "per_class": {
+      "High": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1_score": 0.9744,
+        "support": 40
+      },
+      "Low": {
+        "precision": 0.9524,
+        "recall": 1.0,
+        "f1_score": 0.9756,
+        "support": 40
+      },
+      "Medium": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 40
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "High",
+        "Low",
+        "Medium"
+      ],
+      "matrix": [
+        [
+          38,
+          2,
+          0
+        ],
+        [
+          0,
+          40,
+          0
+        ],
+        [
+          0,
+          0,
+          40
+        ]
+      ]
+    }
+  }
+}

@@ -12,6 +12,10 @@ MANIFEST_PATH = os.path.join(MODEL_DIR, "decision_tree_metrics.json")
 MODEL_FILES = {"status": "status_decision_tree.joblib", "type": "type_decision_tree.joblib", "risk": "risk_decision_tree.joblib"}
 RF_MODEL_PATH = os.path.join(MODEL_DIR, "rf_model.joblib")
 RF_METRICS_PATH = os.path.join(MODEL_DIR, "metrics.json")
+# Forecasting should never delay the rest of the analytics response.  A year
+# gives the model enough recent seasonality while keeping ARIMA bounded for a
+# district that has an old or malformed historical date.
+FORECAST_HISTORY_DAYS = 365
 
 class DecisionTreeAnalyticsService:
     def __init__(self):
@@ -81,14 +85,20 @@ class DecisionTreeAnalyticsService:
             return {"status": "unavailable", "message": "Forecast requires valid complaint dates."}
 
         daily = dates.dt.normalize().value_counts().sort_index()
-        history = daily.reindex(pd.date_range(daily.index.min(), daily.index.max(), freq="D", tz="UTC"), fill_value=0).astype(float)
+        latest_day = daily.index.max()
+        earliest_day = max(daily.index.min(), latest_day - pd.Timedelta(days=FORECAST_HISTORY_DAYS - 1))
+        history = daily.reindex(
+            pd.date_range(earliest_day, latest_day, freq="D", tz="UTC"), fill_value=0
+        ).astype(float)
         if len(history) < 14:
             return {"status": "unavailable", "message": "Forecast requires at least 14 days of dated history."}
         if history.nunique() < 2:
             return {"status": "unavailable", "message": "Forecast requires varying complaint-volume history."}
 
         try:
-            fitted = ARIMA(history, order=(1, 0, 1)).fit()
+            # Limit optimizer iterations so an unstable data series cannot
+            # make the officer Analytics endpoint time out.
+            fitted = ARIMA(history, order=(1, 0, 1)).fit(method_kwargs={"maxiter": 50})
             projection = fitted.get_forecast(steps=7)
             predicted = projection.predicted_mean
             intervals = projection.conf_int(alpha=0.05)

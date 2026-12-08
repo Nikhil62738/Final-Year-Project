@@ -2,7 +2,7 @@ import nodemailer from "nodemailer";
 
 export async function sendEmail({ to, subject, html }) {
   const host = process.env.BREVO_SMTP_HOST || "smtp-relay.brevo.com";
-  const port = Number.parseInt(process.env.BREVO_SMTP_PORT || "587", 10);
+  const port = Number.parseInt(process.env.BREVO_SMTP_PORT || "2525", 10);
   const user = process.env.BREVO_SMTP_USER;
   const pass = process.env.BREVO_SMTP_KEY;
   const senderEmail = process.env.BREVO_SENDER_EMAIL;

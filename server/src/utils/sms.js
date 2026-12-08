@@ -149,12 +149,13 @@ export async function sendSMS({ to, message, otp }) {
 
   // Visual Console Output (Always logged for developer visibility and verification)
   const timestamp = new Date().toLocaleTimeString("en-IN", { timeZone: "Asia/Kolkata" });
+  const safeMessage = otp ? message.replaceAll(String(otp), "******") : message;
   console.log("\n╔════════════════════════════════════════════════════════════════════╗");
   console.log(`║ 📱 MOBILE SMS DISPATCHED [${timestamp}]`);
   console.log(`║ To: ${cleanedPhone}`);
   console.log(`║ Provider: ${providerUsed} (Delivered: ${delivered ? "YES (Live Gateway)" : "LOGGED / SIMULATED"})`);
   console.log("╟────────────────────────────────────────────────────────────────────╢");
-  console.log(`║ Message: ${message}`);
+  console.log(`║ Message: ${safeMessage}`);
   console.log("╚════════════════════════════════════════════════════════════════════╝\n");
 
   return { success: true, delivered, provider: providerUsed, to: cleanedPhone };

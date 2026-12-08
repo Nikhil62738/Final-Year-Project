@@ -11,7 +11,7 @@ Public food-safety complaint reporting and action tracking platform built with *
 - **Admin panel is not linked** on the public site. Officers use the hidden URL: `http://localhost:5173/#admin`
 
 ## Run locally
-
+.
 1. Install dependencies:
 
    ```bash

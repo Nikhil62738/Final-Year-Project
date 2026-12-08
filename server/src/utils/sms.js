@@ -11,7 +11,7 @@ import { sendFirebaseMessage } from "./firebase.js";
  * 6. Built-in Safe Logger & Simulation Mode (for testing & development)
  */
 
-export async function sendSMS({ to, message, otp }) {
+export async function sendSMS({ to, message, otp, exactOtp = false }) {
   if (!to || !message) {
     console.warn("[SMS] Missing recipient mobile number or message content.");
     return { success: false, error: "Missing parameters" };
@@ -39,8 +39,8 @@ export async function sendSMS({ to, message, otp }) {
   let delivered = false;
 
   // 1. FIREBASE (Identity Platform / Cloud Messaging / Phone SMS)
-  if (process.env.FIREBASE_API_KEY || process.env.FIREBASE_SMS_URL) {
-    const fbResult = await sendFirebaseMessage({ to: cleanedPhone, message, otp });
+  if (process.env.FIREBASE_SMS_URL || (process.env.FIREBASE_API_KEY && !exactOtp)) {
+    const fbResult = await sendFirebaseMessage({ to: cleanedPhone, message, otp, exactOtp });
     if (fbResult && fbResult.success) {
       delivered = true;
       providerUsed = fbResult.provider || "Firebase";

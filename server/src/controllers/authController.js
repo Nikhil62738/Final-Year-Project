@@ -54,6 +54,16 @@ function signOfficerToken(officer) {
   );
 }
 
+function identifierQuery(identifier) {
+  const value = String(identifier).trim();
+  if (value.includes("@")) return { email: value.toLowerCase() };
+
+  const digits = value.replace(/\D/g, "");
+  const nationalNumber = digits.startsWith("91") && digits.length === 12 ? digits.slice(2) : digits;
+  const phoneVariants = [...new Set([value, digits, nationalNumber, `91${nationalNumber}`, `+91${nationalNumber}`].filter(Boolean))];
+  return { phone: { $in: phoneVariants } };
+}
+
 function signUserToken(user) {
   return jwt.sign(
     { id: user.id, role: "user" },
@@ -424,9 +434,7 @@ export async function requestOtp(req, res) {
   const identifier = emailOrPhone || email || phone;
   if (!identifier) return res.status(400).json({ message: "Email or mobile number is required" });
 
-  const user = await User.findOne({
-    $or: [{ email: String(identifier).toLowerCase() }, { phone: identifier }]
-  });
+  const user = await User.findOne(identifierQuery(identifier));
   if (!user || !user.active) {
     return res.status(404).json({ message: "User account not found or inactive" });
   }
@@ -439,14 +447,21 @@ export async function requestOtp(req, res) {
   user.mcVerificationId = undefined;
   await user.save();
 
-  // Send the same stored OTP by SMS and email so either channel can be used.
+  // Message Central generates its own mobile OTP; keep a separate email OTP.
   if (user.phone) {
     try {
-      const result = await sendSMS({ to: user.phone, message: `Your Aarogya Portal Login OTP is: ${otp}. Valid for 10 minutes.`, otp });
-      smsSent = Boolean(result?.success && result?.delivered);
-      if (!smsSent) console.error("Login OTP SMS was not delivered:", result?.error || `${result?.provider || "SMS provider"} did not confirm live delivery`);
+      const result = await sendMCOtp(user.phone);
+      user.mcVerificationId = result.verificationId;
+      await user.save();
+      smsSent = true;
     } catch (err) {
-      console.error("Login OTP SMS delivery failed:", err.message);
+      console.error("Message Central login OTP failed:", err.message);
+      try {
+        const result = await sendSMS({ to: user.phone, message: `Your Aarogya Portal Login OTP is: ${otp}. Valid for 10 minutes.`, otp, exactOtp: true });
+        smsSent = Boolean(result?.success && result?.delivered);
+      } catch (fallbackError) {
+        console.error("Fallback login OTP SMS failed:", fallbackError.message);
+      }
     }
   }
 
@@ -458,7 +473,7 @@ export async function requestOtp(req, res) {
         html: `
           <h2 style="color: #0f172a; margin-top: 0;">Login Verification Code</h2>
           <p>Hello ${user.name || "Citizen"},</p>
-          <p>Your One-Time Password (OTP) for secure login is:</p>
+          <p>Your email One-Time Password (OTP) for secure login is:</p>
           <div style="background-color: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 14px; text-align: center; margin: 16px 0;">
             <span style="font-family: monospace; font-size: 28px; font-weight: 800; letter-spacing: 6px; color: #2563eb;">${otp}</span>
           </div>
@@ -477,10 +492,10 @@ export async function requestOtp(req, res) {
 
   res.json({
     message: smsSent && emailSent
-      ? `OTP sent to your mobile (${user.phone}) and email (${user.email}).`
+      ? `Separate OTPs sent to your mobile (${user.phone}) and email (${user.email}); enter either code.`
       : smsSent
         ? `OTP sent to your registered mobile (${user.phone}).${user.email ? " Email delivery failed; use the mobile code." : ""}`
-        : `OTP sent to your registered email (${user.email}).`
+        : `OTP sent to your registered email (${user.email}).${user.phone ? " Mobile delivery failed; use the email code." : ""}`
   });
 }
 
@@ -489,21 +504,27 @@ export async function verifyOtp(req, res) {
   const identifier = emailOrPhone || email || phone;
   if (!identifier || !otp) return res.status(400).json({ message: "Email/mobile number and OTP are required" });
 
-  const user = await User.findOne({
-    $or: [{ email: String(identifier).toLowerCase() }, { phone: identifier }]
-  });
+  const user = await User.findOne(identifierQuery(identifier));
   if (!user || !user.active) {
     return res.status(404).json({ message: "User account not found or inactive" });
   }
 
-  // --- Verify via Message Central VerifyNow (phone-based OTP) ---
+  // Accept either the Message Central phone OTP or the email OTP.
   if (user.mcVerificationId) {
     try {
       await validateMCOtp(user.mcVerificationId, otp, user.phone);
       user.mcVerificationId = undefined;
+      user.otp = undefined;
+      user.otpExpires = undefined;
       await user.save();
     } catch (err) {
-      return res.status(401).json({ message: err.message || "Invalid or expired OTP" });
+      if (user.otp !== otp || !user.otpExpires || user.otpExpires < new Date()) {
+        return res.status(401).json({ message: err.message || "Invalid or expired OTP" });
+      }
+      user.mcVerificationId = undefined;
+      user.otp = undefined;
+      user.otpExpires = undefined;
+      await user.save();
     }
   } else {
     // --- Fallback: verify against locally stored OTP ---
@@ -534,9 +555,9 @@ export async function requestPasswordResetOtp(req, res) {
 
   let account = null;
   if (role === "admin") {
-    account = await Officer.findOne({ $or: [{ phone: emailOrPhone }, { email: String(emailOrPhone).toLowerCase() }] });
+    account = await Officer.findOne(identifierQuery(emailOrPhone));
   } else {
-    account = await User.findOne({ $or: [{ phone: emailOrPhone }, { email: String(emailOrPhone).toLowerCase() }] });
+    account = await User.findOne(identifierQuery(emailOrPhone));
   }
 
   if (!account || !account.active) {
@@ -550,47 +571,64 @@ export async function requestPasswordResetOtp(req, res) {
   const otp = Math.floor(100000 + Math.random() * 900000).toString();
   account.resetOtp = otp;
   account.resetOtpExpires = new Date(Date.now() + 10 * 60000);
+  account.mcResetVerificationId = undefined;
   await account.save();
+  let smsSent = false;
+  let emailSent = false;
 
-  // --- Mobile OTP via Message Central VerifyNow for password reset ---
+  // Message Central creates the phone OTP; the locally stored OTP is for email.
   if (account.phone) {
     try {
-      const mc = await sendMCOtp(account.phone);
-      account.mcResetVerificationId = mc.verificationId;
-      account.resetOtp = undefined;
-      account.resetOtpExpires = undefined;
+      const result = await sendMCOtp(account.phone);
+      account.mcResetVerificationId = result.verificationId;
       await account.save();
-      console.log(`[MC VerifyNow] Password reset OTP sent to ${account.phone}`);
+      smsSent = true;
     } catch (err) {
-      console.error("[MC VerifyNow] Reset OTP error:", err.message);
-      // Fallback: SMS with manually generated OTP (already saved above)
-      sendSMS({ to: account.phone, message: `Your Aarogya Password Reset OTP is: ${otp}. Valid for 10 minutes.` })
-        .catch((e) => console.error("Reset SMS fallback error:", e));
+      console.error("Message Central password reset OTP failed:", err.message);
+      try {
+        const result = await sendSMS({
+          to: account.phone,
+          message: `Your Aarogya Password Reset OTP is: ${otp}. Valid for 10 minutes.`,
+          otp,
+          exactOtp: true
+        });
+        smsSent = Boolean(result?.success && result?.delivered);
+      } catch (fallbackError) {
+        console.error("Fallback password reset OTP SMS failed:", fallbackError.message);
+      }
     }
   }
 
-  // Send Email OTP
   if (account.email) {
-    sendEmail({
-      to: account.email,
-      subject: "Your Password Reset OTP - Aarogya",
-      html: `
-        <h2 style="color: #0f172a; margin-top: 0;">Password Reset Request</h2>
-        <p>Your One-Time Password to reset your password is:</p>
-        <div style="background-color: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 14px; text-align: center; margin: 16px 0;">
-          <span style="font-family: monospace; font-size: 28px; font-weight: 800; letter-spacing: 6px; color: #2563eb;">${otp}</span>
-        </div>
-        <p style="color: #64748b; font-size: 13px;">It will expire in 10 minutes.</p>
-      `
-    }).catch((err) => console.error("Reset Email error:", err));
+    try {
+      await sendEmail({
+        to: account.email,
+        subject: "Your Password Reset OTP - Aarogya",
+        html: `
+          <h2 style="color: #0f172a; margin-top: 0;">Password Reset Request</h2>
+          <p>Your email One-Time Password to reset your password is:</p>
+          <div style="background-color: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 14px; text-align: center; margin: 16px 0;">
+            <span style="font-family: monospace; font-size: 28px; font-weight: 800; letter-spacing: 6px; color: #2563eb;">${otp}</span>
+          </div>
+          <p style="color: #64748b; font-size: 13px;">It will expire in 10 minutes.</p>
+        `
+      });
+      emailSent = true;
+    } catch (err) {
+      console.error("Password reset OTP email delivery failed:", err.message);
+    }
+  }
+
+  if (!smsSent && !emailSent) {
+    return res.status(503).json({ message: "Password reset OTP delivery failed. Check SMS and email provider settings, then try again." });
   }
 
   res.json({
-    message: account.phone && account.email
-      ? `Password reset OTP sent to your mobile (${account.phone}) and email (${account.email})`
-      : account.phone
-        ? `Password reset OTP sent to your mobile (${account.phone})`
-        : `Password reset OTP sent to your email (${account.email})`
+    message: smsSent && emailSent
+      ? `Separate password reset OTPs sent to your mobile (${account.phone}) and email (${account.email}); enter either code.`
+      : smsSent
+        ? `Password reset OTP sent to your mobile (${account.phone}).${account.email ? " Email delivery failed; use the mobile code." : ""}`
+        : `Password reset OTP sent to your email (${account.email}).${account.phone ? " SMS delivery failed; use the email code." : ""}`
   });
 }
 
@@ -604,31 +642,29 @@ export async function verifyPasswordReset(req, res) {
 
   let account = null;
   if (role === "admin") {
-    account = await Officer.findOne({ $or: [{ phone: emailOrPhone }, { email: String(emailOrPhone).toLowerCase() }] });
+    account = await Officer.findOne(identifierQuery(emailOrPhone));
   } else {
-    account = await User.findOne({ $or: [{ phone: emailOrPhone }, { email: String(emailOrPhone).toLowerCase() }] });
+    account = await User.findOne(identifierQuery(emailOrPhone));
   }
 
   if (!account || !account.active) {
     return res.status(404).json({ message: "Account not found or inactive" });
   }
 
-  // --- Verify via Message Central VerifyNow (phone-based reset OTP) ---
   if (account.mcResetVerificationId) {
     try {
       await validateMCOtp(account.mcResetVerificationId, otp, account.phone);
-      account.mcResetVerificationId = undefined;
     } catch (err) {
-      return res.status(401).json({ message: err.message || "Invalid or expired OTP" });
+      if (account.resetOtp !== otp || !account.resetOtpExpires || account.resetOtpExpires < new Date()) {
+        return res.status(401).json({ message: err.message || "Invalid or expired OTP" });
+      }
     }
-  } else {
-    // --- Fallback: verify against locally stored OTP ---
-    if (account.resetOtp !== otp || account.resetOtpExpires < new Date()) {
-      return res.status(401).json({ message: "Invalid or expired OTP" });
-    }
-    account.resetOtp = undefined;
-    account.resetOtpExpires = undefined;
+  } else if (account.resetOtp !== otp || !account.resetOtpExpires || account.resetOtpExpires < new Date()) {
+    return res.status(401).json({ message: "Invalid or expired OTP" });
   }
+  account.resetOtp = undefined;
+  account.resetOtpExpires = undefined;
+  account.mcResetVerificationId = undefined;
 
   account.passwordHash = await bcrypt.hash(newPassword, 12);
   await account.save();

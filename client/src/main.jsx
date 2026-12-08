@@ -2329,7 +2329,7 @@ function Login({ mode, loginRedirect, setCitizen, setOfficer, navigate, forceNav
               {currentMode === "otp_verify" && (
                 <>
                   <p style={{ fontSize: "0.82rem", color: "#475569", margin: "0 0 0.8rem 0" }}>
-                    Enter the 6-digit OTP code sent to <strong>{emailOrPhone}</strong>:
+                    Enter the code sent to the account’s registered mobile or email. If both are available, either code works.
                   </p>
                   <label className="swift-label">Enter 6-digit OTP</label>
                   <div className="swift-input-wrap">
@@ -2363,6 +2363,9 @@ function Login({ mode, loginRedirect, setCitizen, setOfficer, navigate, forceNav
 
               {currentMode === "forgot_password_verify" && (
                 <>
+                  <p style={{ fontSize: "0.82rem", color: "#475569", margin: "0 0 0.8rem 0" }}>
+                    Enter the reset code sent to the account’s registered mobile or email. If both are available, either code works.
+                  </p>
                   <label className="swift-label">Enter 6-digit Reset OTP</label>
                   <div className="swift-input-wrap">
                     <span className="swift-input-icon"><IconLock /></span>

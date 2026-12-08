@@ -61,7 +61,7 @@ export function getFirebaseAdmin() {
  * @param {string} params.message - SMS message or OTP notification text
  * @param {string} [params.otp] - Optional specific OTP code
  */
-export async function sendFirebaseMessage({ to, message, otp }) {
+export async function sendFirebaseMessage({ to, message, otp, exactOtp = false }) {
   // Use the configured firebaseConfig (has hardcoded fallbacks for aarogya-6273)
   const firebaseApiKey = firebaseConfig.apiKey;
   const firebaseProjectId = firebaseConfig.projectId;
@@ -78,7 +78,7 @@ export async function sendFirebaseMessage({ to, message, otp }) {
   }
 
   // 1. Firebase Identity Platform REST API (sendVerificationCode)
-  if (firebaseApiKey) {
+  if (firebaseApiKey && !exactOtp) {
     try {
       const url = `https://identitytoolkit.googleapis.com/v1/accounts:sendVerificationCode?key=${firebaseApiKey}`;
       const response = await fetch(url, {

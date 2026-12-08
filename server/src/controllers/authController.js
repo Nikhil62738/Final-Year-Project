@@ -443,8 +443,8 @@ export async function requestOtp(req, res) {
   if (user.phone) {
     try {
       const result = await sendSMS({ to: user.phone, message: `Your Aarogya Portal Login OTP is: ${otp}. Valid for 10 minutes.`, otp });
-      smsSent = Boolean(result?.success);
-      if (!smsSent) console.error("Login OTP SMS delivery failed:", result?.error || "SMS provider did not confirm delivery");
+      smsSent = Boolean(result?.success && result?.delivered);
+      if (!smsSent) console.error("Login OTP SMS was not delivered:", result?.error || `${result?.provider || "SMS provider"} did not confirm live delivery`);
     } catch (err) {
       console.error("Login OTP SMS delivery failed:", err.message);
     }

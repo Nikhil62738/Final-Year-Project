@@ -1894,6 +1894,7 @@ function Login({ mode, loginRedirect, setCitizen, setOfficer, navigate, forceNav
   const [password, setPassword] = useState("");
   const [otp, setOtp] = useState("");
   const [message, setMessage] = useState("");
+  const [otpSending, setOtpSending] = useState(false);
   const [resetRole, setResetRole] = useState("user");
   const [showPassword, setShowPassword] = useState(false);
   const [rememberMe, setRememberMe] = useState(true);
@@ -1927,12 +1928,22 @@ function Login({ mode, loginRedirect, setCitizen, setOfficer, navigate, forceNav
     setMessage("");
 
     if (currentMode === "otp_request") {
+      setOtpSending(true);
+      const controller = new AbortController();
+      const timeoutId = window.setTimeout(() => controller.abort(), 20000);
       try {
-        const res = await api("/api/auth/users/otp/request", { method: "POST", body: JSON.stringify({ emailOrPhone }) });
+        const res = await api("/api/auth/users/otp/request", { method: "POST", body: JSON.stringify({ emailOrPhone }), signal: controller.signal });
         setMessage(res.message || "OTP sent to your registered mobile number and email!");
         setCurrentMode("otp_verify");
       } catch (error) {
-        setMessage(error.message);
+        setMessage(error.name === "AbortError"
+          ? "OTP request timed out. Check the backend email/SMS provider settings and try again."
+          : error.message === "Failed to fetch"
+            ? "Could not reach the login service. Check your internet connection or backend availability."
+            : error.message);
+      } finally {
+        window.clearTimeout(timeoutId);
+        setOtpSending(false);
       }
       return;
     }
@@ -2307,8 +2318,8 @@ function Login({ mode, loginRedirect, setCitizen, setOfficer, navigate, forceNav
                     />
                   </div>
 
-                  <button className="swift-button auth-submit-btn">
-                    <span>Send OTP</span>
+                  <button className="swift-button auth-submit-btn" disabled={otpSending}>
+                    <span>{otpSending ? "Sending OTP..." : "Send OTP"}</span>
                     <span className="btn-arrow">→</span>
                   </button>
                   <button type="button" className="swift-otp" onClick={() => setCurrentMode("login")}>Back to password login</button>

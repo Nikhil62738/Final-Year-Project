@@ -433,59 +433,53 @@ export async function requestOtp(req, res) {
 
   let smsSent = false;
   let emailSent = false;
+  const otp = Math.floor(100000 + Math.random() * 900000).toString();
+  user.otp = otp;
+  user.otpExpires = new Date(Date.now() + 10 * 60000);
+  user.mcVerificationId = undefined;
+  await user.save();
 
-  // --- Mobile OTP via Message Central VerifyNow ---
+  // Send the same stored OTP by SMS and email so either channel can be used.
   if (user.phone) {
     try {
-      const mc = await sendMCOtp(user.phone);
-      user.mcVerificationId = mc.verificationId;
-      // Clear old email-based OTP since we're using MC for phone
-      user.otp = undefined;
-      user.otpExpires = undefined;
-      await user.save();
-      smsSent = true;
-      console.log(`[MC VerifyNow] Login OTP sent to ${user.phone}`);
+      const result = await sendSMS({ to: user.phone, message: `Your Aarogya Portal Login OTP is: ${otp}. Valid for 10 minutes.`, otp });
+      smsSent = Boolean(result?.success);
+      if (!smsSent) console.error("Login OTP SMS delivery failed:", result?.error || "SMS provider did not confirm delivery");
     } catch (err) {
-      console.error("[MC VerifyNow] Send OTP error:", err.message);
-      // Fallback: generate & store OTP manually and send via SMS
-      const otp = Math.floor(100000 + Math.random() * 900000).toString();
-      user.otp = otp;
-      user.otpExpires = new Date(Date.now() + 10 * 60000);
-      user.mcVerificationId = undefined;
-      await user.save();
-      sendSMS({ to: user.phone, message: `Your Aarogya Portal Login OTP is: ${otp}. Valid for 10 minutes.` })
-        .catch((e) => console.error("SMS fallback error:", e));
-      smsSent = true;
+      console.error("Login OTP SMS delivery failed:", err.message);
     }
   }
 
-  // --- Email OTP (always sent alongside as a backup) ---
   if (user.email) {
-    // Generate a backup OTP only if MC didn't handle it (no phone)
-    if (!user.phone) {
-      const otp = Math.floor(100000 + Math.random() * 900000).toString();
-      user.otp = otp;
-      user.otpExpires = new Date(Date.now() + 10 * 60000);
-      await user.save();
+    try {
+      await sendEmail({
+        to: user.email,
+        subject: "Your Aarogya Portal Login OTP",
+        html: `
+          <h2 style="color: #0f172a; margin-top: 0;">Login Verification Code</h2>
+          <p>Hello ${user.name || "Citizen"},</p>
+          <p>Your One-Time Password (OTP) for secure login is:</p>
+          <div style="background-color: #f1f5f9; border: 1px solid #cbd5e1; border-radius: 6px; padding: 14px; text-align: center; margin: 16px 0;">
+            <span style="font-family: monospace; font-size: 28px; font-weight: 800; letter-spacing: 6px; color: #2563eb;">${otp}</span>
+          </div>
+          <p style="color: #64748b; font-size: 13px;">This code expires in 10 minutes. If you did not request it, please ignore this email.</p>
+        `
+      });
+      emailSent = true;
+    } catch (err) {
+      console.error("Login OTP email delivery failed:", err.message);
     }
-    sendEmail({
-      to: user.email,
-      subject: "Your Aarogya Portal Login OTP",
-      html: `
-        <h2 style="color: #0f172a; margin-top: 0;">Login Verification Code</h2>
-        <p>Hello ${user.name || "Citizen"},</p>
-        <p>Your One-Time Password (OTP) for secure login has been sent to your registered mobile number.</p>
-        <p style="color: #64748b; font-size: 13px;">If you did not receive the SMS, please check the spam folder or request a new OTP.</p>
-      `
-    }).catch((err) => console.error("Email OTP notify error:", err));
-    emailSent = true;
+  }
+
+  if (!smsSent && !emailSent) {
+    return res.status(503).json({ message: "OTP delivery failed. Check SMS and Brevo SMTP configuration, then try again." });
   }
 
   res.json({
     message: smsSent && emailSent
-      ? `OTP sent to your mobile (${user.phone}) via Message Central. A notification has also been sent to ${user.email}.`
+      ? `OTP sent to your mobile (${user.phone}) and email (${user.email}).`
       : smsSent
-        ? `OTP sent to your registered mobile (${user.phone}) via Message Central.`
+        ? `OTP sent to your registered mobile (${user.phone}).${user.email ? " Email delivery failed; use the mobile code." : ""}`
         : `OTP sent to your registered email (${user.email}).`
   });
 }

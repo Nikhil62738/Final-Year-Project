@@ -2491,12 +2491,6 @@ function AdminLogin({ setOfficer, setPage }) {
     }
   }
 
-  function fillDemoAdmin() {
-    setEmail("fda@gmail.com");
-    setPassword("Admin@12345");
-    setMessage("");
-  }
-
   return (
     <section className="admin-split-page">
       {/* Left Column: Official FDA Hero Branding */}
@@ -2601,17 +2595,6 @@ function AdminLogin({ setOfficer, setPage }) {
               <span>{message}</span>
             </div>
           )}
-
-          {/* 1-Click Demo Credentials Chip */}
-          <button
-            type="button"
-            className="admin-split-demo-chip"
-            onClick={fillDemoAdmin}
-            title="Click to auto-fill default admin credentials"
-          >
-            <span>⚡ Fill Default Admin Credentials</span>
-            <span className="chip-badge">fda@gmail.com</span>
-          </button>
 
           <form onSubmit={submit}>
             <div className="admin-split-form-group">

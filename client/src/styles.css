@@ -3723,38 +3723,6 @@ body:has(.login-page) {
   margin: 0 auto 20px;
 }
 
-/* Quick Fill Demo Chip */
-.admin-split-demo-chip {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  padding: 8px 12px;
-  background: #fffbeb;
-  border: 1px dashed #f59e0b;
-  border-radius: 7px;
-  font-size: 0.76rem;
-  color: #92400e;
-  cursor: pointer;
-  margin-bottom: 20px;
-  font-weight: 600;
-  transition: all 0.15s ease;
-}
-
-.admin-split-demo-chip:hover {
-  background: #fef3c7;
-  border-color: #d97706;
-}
-
-.admin-split-demo-chip span.chip-badge {
-  background: #f59e0b;
-  color: #ffffff;
-  padding: 2px 6px;
-  border-radius: 4px;
-  font-size: 0.7rem;
-  font-weight: 700;
-}
-
 /* Form Groups */
 .admin-split-form-group {
   margin-bottom: 18px;
@@ -4005,10 +3973,6 @@ body:has(.login-page) {
     margin-bottom: 12px;
   }
 
-  .admin-split-demo-chip {
-    margin-bottom: 12px;
-  }
-
   .admin-split-form-group {
     margin-bottom: 12px;
   }
@@ -4048,8 +4012,7 @@ body:has(.login-page) {
   }
 
   .admin-split-card-sub,
-  .admin-split-clearance-pill,
-  .admin-split-demo-chip {
+  .admin-split-clearance-pill {
     margin-bottom: 8px;
   }
 

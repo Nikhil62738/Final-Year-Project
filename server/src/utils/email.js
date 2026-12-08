@@ -1,25 +1,23 @@
 import nodemailer from "nodemailer";
 
 export async function sendEmail({ to, subject, html }) {
-  const host = process.env.SMTP_HOST;
-  const port = process.env.SMTP_PORT;
-  const user = process.env.SMTP_USER;
-  const pass = process.env.SMTP_PASS;
+  const host = process.env.BREVO_SMTP_HOST || "smtp-relay.brevo.com";
+  const port = Number.parseInt(process.env.BREVO_SMTP_PORT || "587", 10);
+  const user = process.env.BREVO_SMTP_USER;
+  const pass = process.env.BREVO_SMTP_KEY;
+  const senderEmail = process.env.BREVO_SENDER_EMAIL;
+  const senderName = process.env.BREVO_SENDER_NAME || "Aarogya Food Safety";
 
-  if (!host || !user || !pass) {
-    console.warn("SMTP credentials not fully provided in .env, skipping email.");
-    return;
+  if (!user || !pass || !senderEmail) {
+    throw new Error("Brevo SMTP is not configured. Set BREVO_SMTP_USER, BREVO_SMTP_KEY, and BREVO_SENDER_EMAIL.");
   }
 
   try {
     const transporter = nodemailer.createTransport({
       host,
-      port: parseInt(port) || 587,
-      secure: parseInt(port) === 465,
-      auth: {
-        user,
-        pass,
-      },
+      port,
+      secure: port === 465,
+      auth: { user, pass },
     });
 
     const styledHtml = `
@@ -39,7 +37,7 @@ export async function sendEmail({ to, subject, html }) {
     `;
 
     const info = await transporter.sendMail({
-      from: `"Aarogya Food Safety" <${user}>`,
+      from: { name: senderName, address: senderEmail },
       to,
       subject,
       html: styledHtml,
@@ -47,6 +45,7 @@ export async function sendEmail({ to, subject, html }) {
 
     console.log("Message sent: %s", info.messageId);
   } catch (error) {
-    console.error("Error sending email via SMTP:", error);
+    console.error("Error sending email via Brevo SMTP:", error);
+    throw error;
   }
 }
